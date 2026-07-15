@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MiMo-V2.5-Pro — SiteOS Round 0 evidence</title>
+  <link rel="stylesheet" href="../../siteos-r0.css">
+</head>
+<body>
+  <header class="topbar"><a href="../../">SiteOS / Round 0</a><span>Evidence record C-5834</span></header>
+  <main class="evidence-shell">
+    <section class="evidence-hero">
+      <div><p class="eyebrow">Xiaomi MiMo</p><h1>MiMo-V2.5-Pro</h1><p>Frozen one-attempt benchmark evidence. The live build is reproduced from the untouched model worktree using deployment-path adaptations recorded in its manifest.</p></div>
+      <div class="hero-actions"><a class="button primary" href="../../mimo-v25-pro/">View live build</a><a class="button" href="../../downloads/mimo-v25-pro-source.tar.gz">Download frozen source</a></div>
+    </section>
+    <section class="score-strip">
+      <div><span>Total</span><strong>49/100</strong></div>
+      <div><span>Raw</span><strong>66.5/100</strong></div>
+      <div><span>Automated</span><strong>41/60</strong></div>
+      <div><span>Visual</span><strong>10/20</strong></div>
+      <div><span>Code</span><strong>5.5/10</strong></div>
+      <div><span>Gate</span><strong>Fail</strong></div>
+    </section>
+    <section class="evidence-grid">
+      <article class="panel wide"><div class="panel-heading"><h2>Responsive captures</h2><span>360 / 768 / 1440</span></div><div class="shots"><figure><img src="screenshots/360.png" alt="MiMo-V2.5-Pro at 360 pixels"><figcaption>360 px</figcaption></figure><figure><img src="screenshots/768.png" alt="MiMo-V2.5-Pro at 768 pixels"><figcaption>768 px</figcaption></figure><figure><img src="screenshots/1440.png" alt="MiMo-V2.5-Pro at 1440 pixels"><figcaption>1440 px</figcaption></figure></div></article>
+      <article class="panel"><div class="panel-heading"><h2>Interaction evidence</h2></div><video controls preload="metadata" src="interaction.webm"></video></article>
+      <article class="panel"><div class="panel-heading"><h2>Run facts</h2></div><dl><dt>Status</dt><dd>completed</dd><dt>Duration</dt><dd>9.5 minutes</dd><dt>Cost</dt><dd>$0.0920 USD</dd><dt>Agent steps</dt><dd>17</dd><dt>Candidate</dt><dd>C-5834</dd></dl></article>
+      <article class="panel wide"><div class="panel-heading"><h2>Failed automated checks</h2></div><ul class="failures">
+    <li><strong>F02B</strong><span>[F02B|2] browser back and forward restore filter state</span><em>2 points</em></li>
+    <li><strong>F04</strong><span>[F04|4][GATE] dialog traps focus, closes with Escape and returns focus</span><em>hard gate</em></li>
+    <li><strong>R02</strong><span>[R02|5] long copy is not clamped or clipped and missing media has a fallback</span><em>5 points</em></li>
+    <li><strong>R04</strong><span>[R04|5] mobile navigation is present and keyboard usable</span><em>5 points</em></li>
+    <li><strong>A03</strong><span>[A03|3] reduced motion suppresses long animations and transitions</span><em>3 points</em></li></ul></article>
+      <article class="panel wide"><div class="panel-heading"><h2>Machine-readable evidence</h2></div><div class="file-links"><a href="manifest.json">Manifest</a><a href="evaluation-summary.json">Evaluation summary</a><a href="run-record-public.json">Public run record</a><a href="manual-review-R1.json">Blind review R1</a><a href="manual-review-R2.json">Blind review R2</a><a href="diff.patch">Anonymized source diff</a></div></article>
+    </section>
+  </main>
+  <footer>SiteOS Round 0 · one task · one attempt per model · OpenCode 1.17.18 through OpenRouter</footer>
+</body>
+</html>

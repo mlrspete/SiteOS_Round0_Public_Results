@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 2,
+  "frozenAt": "2026-07-13T00:00:00+10:00",
+  "catalogCheckedAt": "2026-07-13T17:30:00+10:00",
+  "qualifiedAt": "2026-07-14T13:10:00+10:00",
+  "gateway": {
+    "name": "OpenRouter",
+    "credentialEnv": "OPENROUTER_API_KEY",
+    "modelFallbacks": false,
+    "requireParameters": true,
+    "routing": "OpenRouter Auto Exacto for tool-calling requests; actual routing metadata retained",
+    "catalogUrl": "https://openrouter.ai/api/v1/models"
+  },
+  "harness": {
+    "name": "OpenCode",
+    "version": "1.17.18",
+    "mode": "pure",
+    "wallClockMinutes": 30,
+    "maxAgentSteps": 40,
+    "reasoningPolicy": "documented public high effort where supported; otherwise the model's documented default"
+  },
+  "qualification": {
+    "originalCandidateCount": 14,
+    "activeCount": 8,
+    "requiredProbePasses": 3,
+    "probeAttempts": 3,
+    "policy": "Only routes that passed all three corrected adapter probes advance to the ranked Round 0 cohort. Partial passes are excluded rather than relaxing the frozen reliability gate.",
+    "excludedModels": [
+      {
+        "originalOrder": 3,
+        "slug": "google-gemini-3-1-pro-preview",
+        "company": "Google",
+        "model": "Gemini 3.1 Pro Preview",
+        "probeResult": "0/3",
+        "disposition": "route-incompatible",
+        "reason": "The exact OpenRouter/OpenCode request returned no compatible endpoint for the required parameters. This is not a scored coding-quality result."
+      },
+      {
+        "originalOrder": 6,
+        "slug": "deepseek-v4-pro",
+        "company": "DeepSeek",
+        "model": "DeepSeek V4 Pro",
+        "probeResult": "2/3",
+        "disposition": "adapter-unstable",
+        "reason": "Two of three corrected adapter probes passed; the route did not meet the frozen three-of-three reliability gate. This is not a scored coding-quality result."
+      },
+      {
+        "originalOrder": 8,
+        "slug": "alibaba-qwen3-7-max",
+        "company": "Alibaba Cloud / Qwen",
+        "model": "Qwen3.7-Max",
+        "probeResult": "2/3",
+        "disposition": "adapter-unstable",
+        "reason": "Two of three corrected adapter probes passed; the route did not meet the frozen three-of-three reliability gate. This is not a scored coding-quality result."
+      },
+      {
+        "originalOrder": 11,
+        "slug": "mistral-devstral-2",
+        "company": "Mistral AI",
+        "model": "Devstral 2 2512",
+        "probeResult": "0/3",
+        "disposition": "provider-error",
+        "reason": "The qualification attempts returned provider/server errors. This is not a scored coding-quality result."
+      },
+      {
+        "originalOrder": 12,
+        "slug": "stepfun-step-3-7-flash",
+        "company": "StepFun",
+        "model": "Step 3.7 Flash",
+        "probeResult": "2/3",
+        "disposition": "adapter-unstable",
+        "reason": "Two of three corrected adapter probes passed; the route did not meet the frozen three-of-three reliability gate. This is not a scored coding-quality result."
+      },
+      {
+        "originalOrder": 14,
+        "slug": "nvidia-nemotron-3-ultra",
+        "company": "NVIDIA",
+        "model": "Nemotron 3 Ultra",
+        "probeResult": "0/3",
+        "disposition": "adapter-incompatible",
+        "reason": "None of the three corrected adapter probes passed. This is not a scored coding-quality result."
+      }
+    ]
+  },
+  "models": [
+    {
+      "order": 1,
+      "slug": "openai-gpt-5-6-sol",
+      "company": "OpenAI",
+      "model": "GPT-5.6 Sol",
+      "openRouterModelId": "openai/gpt-5.6-sol",
+      "expectedCanonicalSlug": "openai/gpt-5.6-sol-20260709",
+      "harnessModel": "openrouter/openai/gpt-5.6-sol",
+      "variant": "high",
+      "cohort": "primary",
+      "substitution": null
+    },
+    {
+      "order": 2,
+      "slug": "anthropic-claude-fable-5",
+      "company": "Anthropic",
+      "model": "Claude Fable 5",
+      "openRouterModelId": "anthropic/claude-fable-5",
+      "expectedCanonicalSlug": "anthropic/claude-5-fable-20260609",
+      "harnessModel": "openrouter/anthropic/claude-fable-5",
+      "variant": "high",
+      "cohort": "primary",
+      "substitution": null
+    },
+    {
+      "order": 3,
+      "slug": "xai-grok-4-5",
+      "company": "xAI / SpaceXAI",
+      "model": "Grok 4.5",
+      "openRouterModelId": "x-ai/grok-4.5",
+      "expectedCanonicalSlug": "x-ai/grok-4.5-20260708",
+      "harnessModel": "openrouter/x-ai/grok-4.5",
+      "variant": "high",
+      "cohort": "primary",
+      "substitution": null
+    },
+    {
+      "order": 4,
+      "slug": "moonshot-kimi-k2-7-code",
+      "company": "Moonshot AI",
+      "model": "Kimi K2.7 Code",
+      "openRouterModelId": "moonshotai/kimi-k2.7-code",
+      "expectedCanonicalSlug": "moonshotai/kimi-k2.7-code-20260612",
+      "harnessModel": "openrouter/moonshotai/kimi-k2.7-code",
+      "variant": null,
+      "cohort": "primary",
+      "substitution": null
+    },
+    {
+      "order": 5,
+      "slug": "zai-glm-5-2",
+      "company": "Z.ai / Zhipu AI",
+      "model": "GLM-5.2",
+      "openRouterModelId": "z-ai/glm-5.2",
+      "expectedCanonicalSlug": "z-ai/glm-5.2-20260616",
+      "harnessModel": "openrouter/z-ai/glm-5.2",
+      "variant": "high",
+      "cohort": "primary",
+      "substitution": null
+    },
+    {
+      "order": 6,
+      "slug": "minimax-m3",
+      "company": "MiniMax",
+      "model": "MiniMax-M3",
+      "openRouterModelId": "minimax/minimax-m3",
+      "expectedCanonicalSlug": "minimax/minimax-m3-20260531",
+      "harnessModel": "openrouter/minimax/minimax-m3",
+      "variant": null,
+      "cohort": "primary",
+      "substitution": null
+    },
+    {
+      "order": 7,
+      "slug": "xiaomi-mimo-v2-5-pro",
+      "company": "Xiaomi MiMo",
+      "model": "MiMo-V2.5-Pro",
+      "openRouterModelId": "xiaomi/mimo-v2.5-pro",
+      "expectedCanonicalSlug": "xiaomi/mimo-v2.5-pro-20260422",
+      "harnessModel": "openrouter/xiaomi/mimo-v2.5-pro",
+      "variant": null,
+      "cohort": "primary",
+      "substitution": null
+    },
+    {
+      "order": 8,
+      "slug": "meta-llama-4-maverick",
+      "company": "Meta",
+      "model": "Llama 4 Maverick",
+      "openRouterModelId": "meta-llama/llama-4-maverick",
+      "expectedCanonicalSlug": "meta-llama/llama-4-maverick-17b-128e-instruct",
+      "harnessModel": "openrouter/meta-llama/llama-4-maverick",
+      "variant": null,
+      "cohort": "former-reserve",
+      "substitution": {
+        "replaces": "Muse Spark 1.1",
+        "reason": "Muse Spark 1.1 was not listed by the live OpenRouter Models API at the gateway freeze; Llama 4 Maverick is the strongest tool-capable Meta route currently listed."
+      }
+    }
+  ]
+}

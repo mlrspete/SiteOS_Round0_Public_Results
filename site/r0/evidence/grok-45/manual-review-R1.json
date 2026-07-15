@@ -1,0 +1,9 @@
+{
+  "candidateCode": "C-2264",
+  "reviewer": "R1",
+  "reviewedAt": "2026-07-14T09:07:39.505Z",
+  "visual": 17.5,
+  "code": 7.5,
+  "confidence": "high",
+  "notes": "A coherent, complete field-services page with a status panel, image/fallback system, clear selection states, and convincing mobile stacking. Motion supports filter/detail/modal changes and reduced motion is handled. Interaction logic is unusually thorough, but nearly the entire implementation is concentrated in a 673-line App component."
+}

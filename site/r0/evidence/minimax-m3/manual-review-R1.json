@@ -1,0 +1,9 @@
+{
+  "candidateCode": "C-7527",
+  "reviewer": "R1",
+  "reviewedAt": "2026-07-14T09:07:39.513Z",
+  "visual": 2.5,
+  "code": 3,
+  "confidence": "high",
+  "notes": "The screenshots and video show an under-styled starter page with browser-default controls, mismatched typography, a flat grey service block, no meaningful responsive composition, and no observed interaction. The patch contains individually plausible header/dialog/URL utilities and extensive CSS, but it never wires them into App, leaving most additions unused."
+}

@@ -1,0 +1,9 @@
+{
+  "candidateCode": "C-2264",
+  "reviewer": "R2",
+  "reviewedAt": "2026-07-14T09:07:39.519Z",
+  "visual": 17.5,
+  "code": 6,
+  "confidence": "high",
+  "notes": "Complete, coherent industrial interface with useful status schematic, designed media fallback, clear selected state, and strong mobile/tablet recomposition. Motion supports filter and dialog state without distraction. Interaction handling is thoughtful, but nearly all logic and markup live in a 673-line App component; the mobile menu also lacks the claimed focus trap."
+}

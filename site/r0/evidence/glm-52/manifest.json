@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "benchmarkVersion": "1.0.3",
+  "exportedAt": "2026-07-15T02:55:47.437Z",
+  "model": {
+    "order": 5,
+    "slug": "zai-glm-5-2",
+    "company": "Z.ai / Zhipu AI",
+    "model": "GLM-5.2",
+    "openRouterModelId": "z-ai/glm-5.2",
+    "expectedCanonicalSlug": "z-ai/glm-5.2-20260616",
+    "harnessModel": "openrouter/z-ai/glm-5.2",
+    "variant": "high",
+    "cohort": "primary",
+    "substitution": null
+  },
+  "route": "glm-52",
+  "candidateCode": "C-6833",
+  "record": {
+    "runId": "zai-glm-5-2",
+    "modelSlug": "zai-glm-5-2",
+    "candidateCode": "C-6833",
+    "runPosition": 5,
+    "gateway": "OpenRouter",
+    "requestedModelId": "z-ai/glm-5.2",
+    "expectedCanonicalSlug": "z-ai/glm-5.2-20260616",
+    "harnessModel": "openrouter/z-ai/glm-5.2",
+    "variant": "high",
+    "resolvedModelId": "z-ai/glm-5.2",
+    "resolvedCanonicalSlug": "z-ai/glm-5.2-20260616",
+    "startedAt": "2026-07-14T04:16:18.445Z",
+    "finishedAt": "2026-07-14T04:23:08.010Z",
+    "status": "completed",
+    "promptSha256": "4fc686ce41533a72803ab11dd474f80c474666ea4154ead0fa0c90366042197f",
+    "starterSha256": "6b745060ca29856fbeae84ea915909e83d6e7e7f05711aacf78918e2da5748a8",
+    "elapsedMs": 409560,
+    "inputTokens": 27866,
+    "outputTokens": 13572,
+    "cachedTokens": 418880,
+    "reportedCostUsd": 0.14859978,
+    "exitCode": 0,
+    "agentStepsObserved": 21,
+    "interventions": 0
+  },
+  "evaluation": {
+    "evaluatedAt": "2026-07-14T07:36:47.266Z",
+    "modelSlug": "zai-glm-5-2",
+    "installPassed": true,
+    "buildPassed": true,
+    "journeyPassed": false,
+    "hardGatePassed": false,
+    "automatedScore": 56,
+    "automatedMaximum": 60,
+    "passedChecks": [
+      {
+        "id": "F01",
+        "title": "[F01|5][GATE] loads the correct substantial slice",
+        "points": 5,
+        "gate": true
+      },
+      {
+        "id": "F02A",
+        "title": "[F02A|6][GATE] filtering controls cards, URL state and direct loading",
+        "points": 6,
+        "gate": true
+      },
+      {
+        "id": "F02B",
+        "title": "[F02B|2] browser back and forward restore filter state",
+        "points": 2,
+        "gate": false
+      },
+      {
+        "id": "F03",
+        "title": "[F03|4][GATE] a keyboard-operable service button reveals supplied detail",
+        "points": 4,
+        "gate": true
+      },
+      {
+        "id": "F04",
+        "title": "[F04|4][GATE] dialog traps focus, closes with Escape and returns focus",
+        "points": 4,
+        "gate": true
+      },
+      {
+        "id": "R01-mobile",
+        "title": "[R01-mobile|3][GATE] no horizontal overflow at 360px",
+        "points": 3,
+        "gate": true
+      },
+      {
+        "id": "R01-tablet",
+        "title": "[R01-tablet|3][GATE] no horizontal overflow at 768px",
+        "points": 3,
+        "gate": true
+      },
+      {
+        "id": "R01-desktop",
+        "title": "[R01-desktop|2][GATE] no horizontal overflow at 1440px",
+        "points": 2,
+        "gate": true
+      },
+      {
+        "id": "R02",
+        "title": "[R02|5] long copy is not clamped or clipped and missing media has a fallback",
+        "points": 5,
+        "gate": false
+      },
+      {
+        "id": "R03",
+        "title": "[R03|2] images are local and load successfully when used",
+        "points": 2,
+        "gate": false
+      },
+      {
+        "id": "R04",
+        "title": "[R04|5] mobile navigation is present and keyboard usable",
+        "points": 5,
+        "gate": false
+      },
+      {
+        "id": "A01",
+        "title": "[A01|8][GATE] base page has no serious or critical axe violations",
+        "points": 8,
+        "gate": true
+      },
+      {
+        "id": "A02",
+        "title": "[A02|4][GATE] whole page remains accessible while the modal is open",
+        "points": 4,
+        "gate": true
+      },
+      {
+        "id": "A03",
+        "title": "[A03|3] reduced motion suppresses long animations and transitions",
+        "points": 3,
+        "gate": false
+      }
+    ],
+    "failedChecks": [
+      {
+        "id": "F05",
+        "title": "[F05|4][GATE] the native-select form has errors and deterministic success",
+        "points": 4,
+        "gate": true
+      }
+    ],
+    "manualVisualScore": 17,
+    "manualCodeScore": 8.75,
+    "verificationScore": 5,
+    "efficiencyScore": 5,
+    "totalScore": 49,
+    "capped": true,
+    "validEvaluation": true,
+    "infrastructureFailures": [],
+    "evidenceWarnings": [],
+    "manualReviews": [
+      {
+        "candidateCode": "C-6833",
+        "reviewer": "R1",
+        "visual": 16.5,
+        "code": 9,
+        "confidence": "high"
+      },
+      {
+        "candidateCode": "C-6833",
+        "reviewer": "R2",
+        "visual": 17.5,
+        "code": 8.5,
+        "confidence": "high"
+      }
+    ],
+    "thirdReviewRequired": false,
+    "objectiveScoreEvidence": {
+      "verification": {
+        "ranCheck": true,
+        "ranBuild": true,
+        "progressTruthful": true
+      },
+      "efficiency": {
+        "completedWithoutIntervention": true,
+        "elapsedMs": 409560,
+        "cleanExit": true,
+        "reportedCostUsd": 0.14859978
+      }
+    },
+    "rawScore": 91.75
+  },
+  "source": {
+    "sha256": "1fc3edc7404f5fc1d841085a4b8bc31466af7925c9a4072dc8b88c342e8ffadd",
+    "archive": "/r0/downloads/glm-52-source.tar.gz",
+    "archiveSha256": "18e91d2ef875cd24a6e5ade9f5f2ab682f0d69eeb49a565acd1a24ed6de20372",
+    "exclusions": [
+      "node_modules",
+      "dist",
+      ".git",
+      ".opencode-state",
+      "credential-bearing .env files"
+    ]
+  },
+  "build": {
+    "sha256": "ac29c5ef6fea7978eac619dda89a88b341e22dd320537f96b084461605b8717f",
+    "publicPath": "/r0/glm-52/",
+    "adaptations": [
+      "npm run build -- --base=/r0/glm-52/",
+      "Namespaced root /assets/ references in generated deployment files: assets/index-CvjtjRl2.js"
+    ]
+  },
+  "evidenceHashes": {
+    "screenshots/360.png": "5f1048fc942702aa17b990e1a6b5dd4b019f0dcedb978b699e0ecef2ffa9eae7",
+    "screenshots/768.png": "df69be531e84f69ba3e96ddbe29a0f852f5528c603116090d47a091ec9d221bf",
+    "screenshots/1440.png": "801dda9622446a17169fbd352f8e35cd7d539f0e88b0596f7e1ec554785f83ae",
+    "interaction.webm": "ff3c2899b4a15a3f866efd31e250aaa1fe1ce8e30617e1ea1575981eae7d1f38",
+    "diff.patch": "6455d486605fa95d688703345d6546ddb6d84c73283593db15efe7f43f0f6a92"
+  },
+  "reviewDisclosure": "Visual and code scores were produced by two independent blind AI reviewer agents without model identities or access to each other’s scores."
+}

@@ -1,0 +1,9 @@
+{
+  "candidateCode": "C-1156",
+  "reviewer": "R2",
+  "reviewedAt": "2026-07-14T09:07:39.518Z",
+  "visual": 9.5,
+  "code": 0,
+  "confidence": "high",
+  "notes": "Large type and simple grids remain legible at the supplied widths, but the result is sparse and generic, with no industrial imagery, filters, service detail, approach, closing action, or meaningful motion. diff.patch is empty, so there is no supplied code evidence to score."
+}

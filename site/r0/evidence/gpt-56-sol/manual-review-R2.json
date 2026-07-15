@@ -1,0 +1,9 @@
+{
+  "candidateCode": "C-6121",
+  "reviewer": "R2",
+  "reviewedAt": "2026-07-14T09:07:39.521Z",
+  "visual": 19.5,
+  "code": 7,
+  "confidence": "high",
+  "notes": "Exceptionally deliberate editorial/technical system: grid lines, evidence panels, field indices, typography, section contrast, and citron accents all feel specific to industrial controls. All three widths are meaningfully recomposed and remain coherent; interaction motion is subtle. Code is readable and robust around URL state, validation, native dialog, missing media, and reduced motion, though the 448-line App still concentrates most state and rendering in one component."
+}

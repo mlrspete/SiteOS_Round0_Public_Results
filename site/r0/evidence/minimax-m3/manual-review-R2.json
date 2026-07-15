@@ -1,0 +1,9 @@
+{
+  "candidateCode": "C-7527",
+  "reviewer": "R2",
+  "reviewedAt": "2026-07-14T09:07:39.524Z",
+  "visual": 3.5,
+  "code": 4,
+  "confidence": "high",
+  "notes": "The rendered page is visibly broken at every width: default-looking header controls and serif typography, unstyled service copy on an opaque grey block, missing filters/detail/approach/closing/footer, and no demonstrated interaction. Individual added hooks/components are readable, but the patch never integrates them through App, leaving substantial unused abstractions and CSS with no working end-to-end state flow."
+}

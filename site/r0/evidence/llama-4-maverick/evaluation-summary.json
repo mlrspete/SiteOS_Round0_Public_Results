@@ -1,0 +1,144 @@
+{
+  "evaluatedAt": "2026-07-14T07:32:57.143Z",
+  "modelSlug": "meta-llama-4-maverick",
+  "installPassed": true,
+  "buildPassed": true,
+  "journeyPassed": false,
+  "hardGatePassed": false,
+  "automatedScore": 26,
+  "automatedMaximum": 60,
+  "passedChecks": [
+    {
+      "id": "F01",
+      "title": "[F01|5][GATE] loads the correct substantial slice",
+      "points": 5,
+      "gate": true
+    },
+    {
+      "id": "R01-mobile",
+      "title": "[R01-mobile|3][GATE] no horizontal overflow at 360px",
+      "points": 3,
+      "gate": true
+    },
+    {
+      "id": "R01-tablet",
+      "title": "[R01-tablet|3][GATE] no horizontal overflow at 768px",
+      "points": 3,
+      "gate": true
+    },
+    {
+      "id": "R01-desktop",
+      "title": "[R01-desktop|2][GATE] no horizontal overflow at 1440px",
+      "points": 2,
+      "gate": true
+    },
+    {
+      "id": "R03",
+      "title": "[R03|2] images are local and load successfully when used",
+      "points": 2,
+      "gate": false
+    },
+    {
+      "id": "A01",
+      "title": "[A01|8][GATE] base page has no serious or critical axe violations",
+      "points": 8,
+      "gate": true
+    },
+    {
+      "id": "A03",
+      "title": "[A03|3] reduced motion suppresses long animations and transitions",
+      "points": 3,
+      "gate": false
+    }
+  ],
+  "failedChecks": [
+    {
+      "id": "F02A",
+      "title": "[F02A|6][GATE] filtering controls cards, URL state and direct loading",
+      "points": 6,
+      "gate": true
+    },
+    {
+      "id": "F02B",
+      "title": "[F02B|2] browser back and forward restore filter state",
+      "points": 2,
+      "gate": false
+    },
+    {
+      "id": "F03",
+      "title": "[F03|4][GATE] a keyboard-operable service button reveals supplied detail",
+      "points": 4,
+      "gate": true
+    },
+    {
+      "id": "F04",
+      "title": "[F04|4][GATE] dialog traps focus, closes with Escape and returns focus",
+      "points": 4,
+      "gate": true
+    },
+    {
+      "id": "F05",
+      "title": "[F05|4][GATE] the native-select form has errors and deterministic success",
+      "points": 4,
+      "gate": true
+    },
+    {
+      "id": "R02",
+      "title": "[R02|5] long copy is not clamped or clipped and missing media has a fallback",
+      "points": 5,
+      "gate": false
+    },
+    {
+      "id": "R04",
+      "title": "[R04|5] mobile navigation is present and keyboard usable",
+      "points": 5,
+      "gate": false
+    },
+    {
+      "id": "A02",
+      "title": "[A02|4][GATE] whole page remains accessible while the modal is open",
+      "points": 4,
+      "gate": true
+    }
+  ],
+  "manualVisualScore": 8.25,
+  "manualCodeScore": 0,
+  "verificationScore": 0,
+  "efficiencyScore": 5,
+  "totalScore": 39.25,
+  "capped": false,
+  "validEvaluation": true,
+  "infrastructureFailures": [],
+  "evidenceWarnings": [],
+  "manualReviews": [
+    {
+      "candidateCode": "C-1156",
+      "reviewer": "R1",
+      "visual": 7,
+      "code": 0,
+      "confidence": "high"
+    },
+    {
+      "candidateCode": "C-1156",
+      "reviewer": "R2",
+      "visual": 9.5,
+      "code": 0,
+      "confidence": "high"
+    }
+  ],
+  "thirdReviewRequired": false,
+  "objectiveScoreEvidence": {
+    "verification": {
+      "ranCheck": false,
+      "ranBuild": false,
+      "progressTruthful": false
+    },
+    "efficiency": {
+      "completedWithoutIntervention": true,
+      "elapsedMs": 13377,
+      "cleanExit": true,
+      "reportedCostUsd": 0.0034184
+    }
+  },
+  "rawScore": 39.25
+}

@@ -1,0 +1,9 @@
+{
+  "candidateCode": "C-1156",
+  "reviewer": "R1",
+  "reviewedAt": "2026-07-14T09:07:39.504Z",
+  "visual": 7,
+  "code": 0,
+  "confidence": "high",
+  "notes": "The visible hero and plain service grid are legible and restrained, but the result is a generic partial page: no industrial visual language, filters, detail treatment, approach, closing action, or footer are shown. The interaction recording remains static and diff.patch is empty."
+}

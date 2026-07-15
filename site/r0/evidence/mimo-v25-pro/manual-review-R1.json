@@ -1,0 +1,9 @@
+{
+  "candidateCode": "C-5834",
+  "reviewer": "R1",
+  "reviewedAt": "2026-07-14T09:07:39.507Z",
+  "visual": 8.5,
+  "code": 6,
+  "confidence": "high",
+  "notes": "The visible hero, filters, cards, and modal are clean and usable, but all supplied viewport captures contain very large blank regions because the in-view approach and closing content remains transparent; cards also omit the supplied industrial imagery. The code is readable but monolithic, uses replaceState for filter changes so history is not accumulated, and does not gate Motion entrance states with reduced-motion state."
+}

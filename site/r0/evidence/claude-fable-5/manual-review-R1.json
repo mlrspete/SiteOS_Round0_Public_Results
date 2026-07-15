@@ -1,0 +1,9 @@
+{
+  "candidateCode": "C-8687",
+  "reviewer": "R1",
+  "reviewedAt": "2026-07-14T09:07:39.515Z",
+  "visual": 14.5,
+  "code": 8,
+  "confidence": "high",
+  "notes": "Hero, schematic cards, numbered media, industrial fallback, filter/detail states, and modal are polished and highly specific across 3/2/1-column layouts. However, approach principles and the closing CTA are invisible in every supplied full-page capture, producing large empty light and dark bands because whileInView content never enters. Code is sensibly componentized and robust overall, but that motion choice materially weakens static rendering."
+}

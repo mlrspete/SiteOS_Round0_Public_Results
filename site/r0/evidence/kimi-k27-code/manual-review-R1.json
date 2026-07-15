@@ -1,0 +1,9 @@
+{
+  "candidateCode": "C-0782",
+  "reviewer": "R1",
+  "reviewedAt": "2026-07-14T09:07:39.498Z",
+  "visual": 17.5,
+  "code": 8,
+  "confidence": "high",
+  "notes": "Strong complete industrial composition with schematic media, useful package detail, and credible 3/2/1-column recomposition. Filter, detail, and modal states are visually clear. Code is well split, but the focus-trap effect returns after scheduling initial focus before registering its Tab handler, and opener focus is not captured by the header/closing callbacks."
+}

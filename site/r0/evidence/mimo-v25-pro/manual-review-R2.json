@@ -1,0 +1,9 @@
+{
+  "candidateCode": "C-5834",
+  "reviewer": "R2",
+  "reviewedAt": "2026-07-14T09:07:39.520Z",
+  "visual": 11.5,
+  "code": 5,
+  "confidence": "high",
+  "notes": "The hero, filters, card grid, and dialog are clean and readable, with reasonable one/two/three-column shifts. However, card treatment is generic and the in-view animation leaves the approach and closing sections invisible in every supplied screenshot, producing enormous blank regions. The 576-line monolithic App is organized but uses replaceState for filter changes, does not gate Motion with reduced-motion, and only partially exposes validation state accessibly."
+}

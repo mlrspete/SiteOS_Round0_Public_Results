@@ -1,0 +1,9 @@
+{
+  "candidateCode": "C-6833",
+  "reviewer": "R1",
+  "reviewedAt": "2026-07-14T09:07:39.512Z",
+  "visual": 16.5,
+  "code": 9,
+  "confidence": "high",
+  "notes": "Complete and specific, with an effective field-note hero, schematics, detailed service states, designed fallback, and consistent citron cues. Mobile is particularly coherent; tablet/desktop leave substantial unused space beside the narrow service grid and detail panel. The modular code is easy to follow, though a selected service can remain stale when filtering it out and cancelled dialog values persist on reopen."
+}

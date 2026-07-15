@@ -1,0 +1,9 @@
+{
+  "candidateCode": "C-0782",
+  "reviewer": "R2",
+  "reviewedAt": "2026-07-14T09:07:39.517Z",
+  "visual": 18,
+  "code": 8,
+  "confidence": "high",
+  "notes": "Strong industrial art direction, schematic media, clear service/detail hierarchy, and genuine recomposition across all three widths. Filtering and dialog transitions are restrained. The modular patch is readable, but the focus-trap hook returns before installing its Tab handler, and CSS reduced-motion rules do not disable the JavaScript-driven Motion animations."
+}

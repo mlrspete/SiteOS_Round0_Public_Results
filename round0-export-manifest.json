@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "benchmarkVersion": "1.0.3",
+  "exportedAt": "2026-07-15T02:55:59.272Z",
+  "publicRoot": "/r0",
+  "resultCount": 8,
+  "models": [
+    {
+      "modelSlug": "openai-gpt-5-6-sol",
+      "model": "GPT-5.6 Sol",
+      "company": "OpenAI",
+      "route": "gpt-56-sol",
+      "candidateCode": "C-6121",
+      "totalScore": 49,
+      "rawScore": 77.25,
+      "hardGatePassed": false,
+      "sourceSha256": "6dd3e78a87e71bbd21b4a7a8c00c9c3e62a4649182b62a22cbb85b6f0ff4c164",
+      "buildSha256": "a996ab5558fe7e1503f86d184a7b83ce26319164ae9a01ed09b33270fb8ada3e"
+    },
+    {
+      "modelSlug": "anthropic-claude-fable-5",
+      "model": "Claude Fable 5",
+      "company": "Anthropic",
+      "route": "claude-fable-5",
+      "candidateCode": "C-8687",
+      "totalScore": 49,
+      "rawScore": 83.25,
+      "hardGatePassed": false,
+      "sourceSha256": "0b786a0a3768a63d6d3485394bb85651c7360327f9fb99666097b3009b50bf04",
+      "buildSha256": "8578809b74f22fc97c75243802e3e06d1ff6338d012ae7032815b365c52331c3"
+    },
+    {
+      "modelSlug": "xai-grok-4-5",
+      "model": "Grok 4.5",
+      "company": "xAI / SpaceXAI",
+      "route": "grok-45",
+      "candidateCode": "C-2264",
+      "totalScore": 89.25,
+      "rawScore": 89.25,
+      "hardGatePassed": true,
+      "sourceSha256": "e7f6c41519612ab07f7cfa7737718779fe40f81e339b2c756f91b33d18e23d3d",
+      "buildSha256": "d6738732346b54105c96a5cc50ec52053c82c89f73a46460c39a649c8f802e0c"
+    },
+    {
+      "modelSlug": "moonshot-kimi-k2-7-code",
+      "model": "Kimi K2.7 Code",
+      "company": "Moonshot AI",
+      "route": "kimi-k27-code",
+      "candidateCode": "C-0782",
+      "totalScore": 49,
+      "rawScore": 74.75,
+      "hardGatePassed": false,
+      "sourceSha256": "eb47647bd6c58ad20bf2ce737ebc115b9b9f7d429779822986548e72227a1417",
+      "buildSha256": "a45d4aa420dc50d404363fa0b9b646ca5f1a54d2864ab9efde1d603a9604ce15"
+    },
+    {
+      "modelSlug": "zai-glm-5-2",
+      "model": "GLM-5.2",
+      "company": "Z.ai / Zhipu AI",
+      "route": "glm-52",
+      "candidateCode": "C-6833",
+      "totalScore": 49,
+      "rawScore": 91.75,
+      "hardGatePassed": false,
+      "sourceSha256": "1fc3edc7404f5fc1d841085a4b8bc31466af7925c9a4072dc8b88c342e8ffadd",
+      "buildSha256": "ac29c5ef6fea7978eac619dda89a88b341e22dd320537f96b084461605b8717f"
+    },
+    {
+      "modelSlug": "minimax-m3",
+      "model": "MiniMax-M3",
+      "company": "MiniMax",
+      "route": "minimax-m3",
+      "candidateCode": "C-7527",
+      "totalScore": 31.5,
+      "rawScore": 31.5,
+      "hardGatePassed": false,
+      "sourceSha256": "1c7337709f3ba52c2fc99a33807848cd6963e96c9404116ba398938c88791357",
+      "buildSha256": "3ac33ab448cffae9e2c6c07a54ba7a321a7a076f9db8c6d32995eebb11151a76"
+    },
+    {
+      "modelSlug": "xiaomi-mimo-v2-5-pro",
+      "model": "MiMo-V2.5-Pro",
+      "company": "Xiaomi MiMo",
+      "route": "mimo-v25-pro",
+      "candidateCode": "C-5834",
+      "totalScore": 49,
+      "rawScore": 66.5,
+      "hardGatePassed": false,
+      "sourceSha256": "7d7f9dec70e99e78f2e8bb8671821d65f27bc24b74798d09b6e854152508babb",
+      "buildSha256": "29d72155ca5049879821e42cf0bb1b5abf1b2203a47b455499432c7bbc3be060"
+    },
+    {
+      "modelSlug": "meta-llama-4-maverick",
+      "model": "Llama 4 Maverick",
+      "company": "Meta",
+      "route": "llama-4-maverick",
+      "candidateCode": "C-1156",
+      "totalScore": 39.25,
+      "rawScore": 39.25,
+      "hardGatePassed": false,
+      "sourceSha256": "6b745060ca29856fbeae84ea915909e83d6e7e7f05711aacf78918e2da5748a8",
+      "buildSha256": "26f0f87ca0ccbc4f1d9896fd717c6673848c8f534d353d683f4550e7a3f1b867"
+    }
+  ],
+  "reviewDisclosure": "Visual and code scores were produced by two independent blind AI reviewer agents without model identities or access to each other’s scores."
+}

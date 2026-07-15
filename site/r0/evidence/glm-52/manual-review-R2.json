@@ -1,0 +1,9 @@
+{
+  "candidateCode": "C-6833",
+  "reviewer": "R2",
+  "reviewedAt": "2026-07-14T09:07:39.522Z",
+  "visual": 17.5,
+  "code": 8.5,
+  "confidence": "high",
+  "notes": "Complete and specific field-services presentation with a strong status panel, illustrated services, restrained accent, clear detail state, and polished closing section. Responsive layouts are deliberate, although desktop cards become narrow and text-heavy. Components and hooks are well separated; edge risks are that a selected detail can survive a filter that hides its card, and dialog values/success persist across some close-and-reopen paths."
+}

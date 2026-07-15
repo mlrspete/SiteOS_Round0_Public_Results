@@ -1,0 +1,9 @@
+{
+  "candidateCode": "C-8687",
+  "reviewer": "R2",
+  "reviewedAt": "2026-07-14T09:07:39.524Z",
+  "visual": 13.5,
+  "code": 8.5,
+  "confidence": "high",
+  "notes": "Hero, schematic cards, filters, detail panel, and missing-media treatment form a convincing industrial visual language and adapt well through the service section. But in-view entrance states leave the method cards and entire closing CTA invisible in the supplied screenshots, creating very large blank light and dark regions. The modular code is otherwise strong on native dialog validation, URL history, cleanup, reduced motion, and selection focus; the mobile menu has no focus containment."
+}

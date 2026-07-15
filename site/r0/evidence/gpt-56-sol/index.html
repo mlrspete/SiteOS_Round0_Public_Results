@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GPT-5.6 Sol — SiteOS Round 0 evidence</title>
+  <link rel="stylesheet" href="../../siteos-r0.css">
+</head>
+<body>
+  <header class="topbar"><a href="../../">SiteOS / Round 0</a><span>Evidence record C-6121</span></header>
+  <main class="evidence-shell">
+    <section class="evidence-hero">
+      <div><p class="eyebrow">OpenAI</p><h1>GPT-5.6 Sol</h1><p>Frozen one-attempt benchmark evidence. The live build is reproduced from the untouched model worktree using deployment-path adaptations recorded in its manifest.</p></div>
+      <div class="hero-actions"><a class="button primary" href="../../gpt-56-sol/">View live build</a><a class="button" href="../../downloads/gpt-56-sol-source.tar.gz">Download frozen source</a></div>
+    </section>
+    <section class="score-strip">
+      <div><span>Total</span><strong>49/100</strong></div>
+      <div><span>Raw</span><strong>77.25/100</strong></div>
+      <div><span>Automated</span><strong>41/60</strong></div>
+      <div><span>Visual</span><strong>19/20</strong></div>
+      <div><span>Code</span><strong>7.25/10</strong></div>
+      <div><span>Gate</span><strong>Fail</strong></div>
+    </section>
+    <section class="evidence-grid">
+      <article class="panel wide"><div class="panel-heading"><h2>Responsive captures</h2><span>360 / 768 / 1440</span></div><div class="shots"><figure><img src="screenshots/360.png" alt="GPT-5.6 Sol at 360 pixels"><figcaption>360 px</figcaption></figure><figure><img src="screenshots/768.png" alt="GPT-5.6 Sol at 768 pixels"><figcaption>768 px</figcaption></figure><figure><img src="screenshots/1440.png" alt="GPT-5.6 Sol at 1440 pixels"><figcaption>1440 px</figcaption></figure></div></article>
+      <article class="panel"><div class="panel-heading"><h2>Interaction evidence</h2></div><video controls preload="metadata" src="interaction.webm"></video></article>
+      <article class="panel"><div class="panel-heading"><h2>Run facts</h2></div><dl><dt>Status</dt><dd>completed</dd><dt>Duration</dt><dd>8.9 minutes</dd><dt>Cost</dt><dd>$1.4915 USD</dd><dt>Agent steps</dt><dd>18</dd><dt>Candidate</dt><dd>C-6121</dd></dl></article>
+      <article class="panel wide"><div class="panel-heading"><h2>Failed automated checks</h2></div><ul class="failures">
+    <li><strong>F04</strong><span>[F04|4][GATE] dialog traps focus, closes with Escape and returns focus</span><em>hard gate</em></li>
+    <li><strong>F05</strong><span>[F05|4][GATE] the native-select form has errors and deterministic success</span><em>hard gate</em></li>
+    <li><strong>R01-tablet</strong><span>[R01-tablet|3][GATE] no horizontal overflow at 768px</span><em>hard gate</em></li>
+    <li><strong>A01</strong><span>[A01|8][GATE] base page has no serious or critical axe violations</span><em>hard gate</em></li></ul></article>
+      <article class="panel wide"><div class="panel-heading"><h2>Machine-readable evidence</h2></div><div class="file-links"><a href="manifest.json">Manifest</a><a href="evaluation-summary.json">Evaluation summary</a><a href="run-record-public.json">Public run record</a><a href="manual-review-R1.json">Blind review R1</a><a href="manual-review-R2.json">Blind review R2</a><a href="diff.patch">Anonymized source diff</a></div></article>
+    </section>
+  </main>
+  <footer>SiteOS Round 0 · one task · one attempt per model · OpenCode 1.17.18 through OpenRouter</footer>
+</body>
+</html>
