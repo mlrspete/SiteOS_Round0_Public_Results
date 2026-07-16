@@ -4,65 +4,131 @@
 <body>
   <header class="topbar"><a href="./">SiteOS / Round 0</a><span>Frozen benchmark · July 2026</span></header>
   <main class="gallery-shell">
-    <section class="gallery-hero"><p class="eyebrow">Intentional design · reliability first</p><h1>Eight models. One identical website brief.</h1><p>Every model received the same starter, prompt, harness, tool limit and evaluation. Live builds preserve the model output while applying only the disclosed path adaptations required to serve them together.</p><div class="summary"><span><b>8</b> scored builds</span><span><b>$6.45</b> total run cost</span><span><b>1</b> hard-gate pass</span></div></section>
-    <aside class="method-note"><strong>How to read this</strong><p>A hard-gate failure caps the formal score at 49. Capped entries are reliability failures, not an ordinal second-through-sixth ranking. Raw score remains visible for diagnosis.</p><a href="./ROUND0_RESULTS.md">Full results</a><a href="./METHODOLOGY.md">Methodology</a></aside>
-    <section class="results-grid" aria-label="Round 0 model results"><article class="result-card pass">
-      <div class="card-top"><span>xAI / SpaceXAI</span><b>Gate pass</b></div>
-      <h2>Grok 4.5</h2>
-      <div class="total"><strong>89.25</strong><span>/100</span></div>
-      <div class="metrics"><span>Raw <b>89.25</b></span><span>Auto <b>55/60</b></span><span>Visual <b>17.5/20</b></span><span>Code <b>6.75/10</b></span></div>
-      <p>1.9 minutes · $0.3699 USD · 14 steps</p>
-      <div class="card-actions"><a class="button primary" href="./grok-45/">View build</a><a class="button" href="./evidence/grok-45/">Evidence</a></div>
-    </article><article class="result-card capped">
-      <div class="card-top"><span>Z.ai / Zhipu AI</span><b>Capped</b></div>
-      <h2>GLM-5.2</h2>
-      <div class="total"><strong>49</strong><span>/100</span></div>
-      <div class="metrics"><span>Raw <b>91.75</b></span><span>Auto <b>56/60</b></span><span>Visual <b>17/20</b></span><span>Code <b>8.75/10</b></span></div>
-      <p>6.8 minutes · $0.1486 USD · 21 steps</p>
-      <div class="card-actions"><a class="button primary" href="./glm-52/">View build</a><a class="button" href="./evidence/glm-52/">Evidence</a></div>
-    </article><article class="result-card capped">
-      <div class="card-top"><span>Anthropic</span><b>Capped</b></div>
-      <h2>Claude Fable 5</h2>
-      <div class="total"><strong>49</strong><span>/100</span></div>
-      <div class="metrics"><span>Raw <b>83.25</b></span><span>Auto <b>51/60</b></span><span>Visual <b>14/20</b></span><span>Code <b>8.25/10</b></span></div>
-      <p>10.3 minutes · $3.9549 USD · 27 steps</p>
-      <div class="card-actions"><a class="button primary" href="./claude-fable-5/">View build</a><a class="button" href="./evidence/claude-fable-5/">Evidence</a></div>
-    </article><article class="result-card capped">
-      <div class="card-top"><span>OpenAI</span><b>Capped</b></div>
-      <h2>GPT-5.6 Sol</h2>
-      <div class="total"><strong>49</strong><span>/100</span></div>
-      <div class="metrics"><span>Raw <b>77.25</b></span><span>Auto <b>41/60</b></span><span>Visual <b>19/20</b></span><span>Code <b>7.25/10</b></span></div>
-      <p>8.9 minutes · $1.4915 USD · 18 steps</p>
-      <div class="card-actions"><a class="button primary" href="./gpt-56-sol/">View build</a><a class="button" href="./evidence/gpt-56-sol/">Evidence</a></div>
-    </article><article class="result-card capped">
-      <div class="card-top"><span>Moonshot AI</span><b>Capped</b></div>
-      <h2>Kimi K2.7 Code</h2>
-      <div class="total"><strong>49</strong><span>/100</span></div>
-      <div class="metrics"><span>Raw <b>74.75</b></span><span>Auto <b>40/60</b></span><span>Visual <b>17.75/20</b></span><span>Code <b>8/10</b></span></div>
-      <p>9.2 minutes · $0.3175 USD · 40 steps</p>
-      <div class="card-actions"><a class="button primary" href="./kimi-k27-code/">View build</a><a class="button" href="./evidence/kimi-k27-code/">Evidence</a></div>
-    </article><article class="result-card capped">
-      <div class="card-top"><span>Xiaomi MiMo</span><b>Capped</b></div>
-      <h2>MiMo-V2.5-Pro</h2>
-      <div class="total"><strong>49</strong><span>/100</span></div>
-      <div class="metrics"><span>Raw <b>66.5</b></span><span>Auto <b>41/60</b></span><span>Visual <b>10/20</b></span><span>Code <b>5.5/10</b></span></div>
-      <p>9.5 minutes · $0.0920 USD · 17 steps</p>
-      <div class="card-actions"><a class="button primary" href="./mimo-v25-pro/">View build</a><a class="button" href="./evidence/mimo-v25-pro/">Evidence</a></div>
-    </article><article class="result-card fail">
-      <div class="card-top"><span>Meta</span><b>Gate fail</b></div>
-      <h2>Llama 4 Maverick</h2>
-      <div class="total"><strong>39.25</strong><span>/100</span></div>
-      <div class="metrics"><span>Raw <b>39.25</b></span><span>Auto <b>26/60</b></span><span>Visual <b>8.25/20</b></span><span>Code <b>0/10</b></span></div>
-      <p>0.2 minutes · $0.0034 USD · 2 steps</p>
-      <div class="card-actions"><a class="button primary" href="./llama-4-maverick/">View build</a><a class="button" href="./evidence/llama-4-maverick/">Evidence</a></div>
-    </article><article class="result-card fail">
-      <div class="card-top"><span>MiniMax</span><b>Gate fail</b></div>
-      <h2>MiniMax-M3</h2>
-      <div class="total"><strong>31.5</strong><span>/100</span></div>
-      <div class="metrics"><span>Raw <b>31.5</b></span><span>Auto <b>18/60</b></span><span>Visual <b>3/20</b></span><span>Code <b>3.5/10</b></span></div>
-      <p>5.4 minutes · $0.0720 USD · 40 steps</p>
-      <div class="card-actions"><a class="button primary" href="./minimax-m3/">View build</a><a class="button" href="./evidence/minimax-m3/">Evidence</a></div>
-    </article></section>
+    <section class="gallery-hero">
+      <p class="eyebrow">Intentional design · reliability first</p>
+      <h1>Eight models. One identical website brief.</h1>
+      <p>Every model received the same starter, prompt, harness, tool limit and evaluation. Live builds preserve the model output while applying only the disclosed path adaptations required to serve them together.</p>
+      <div class="summary"><span><b>8</b> scored builds</span><span><b>$6.45</b> total run cost</span><span><b>1</b> qualified build</span><span><b>7</b> not qualified</span></div>
+    </section>
+
+    <aside class="method-note scoring-note">
+      <div><strong>How to read this</strong><p>Qualification and performance are separate. Raw score is the full 100-point result. If any mandatory gate fails, the build is Not qualified; raw scores of 49 or more are capped at an official 49, while lower raw scores remain unchanged.</p><a href="./ROUND0_RESULTS.md">Full results</a><a href="./METHODOLOGY.md">Methodology</a></div>
+      <div class="reading-key"><span><b>Qualified</b>Cleared every mandatory reliability gate.</span><span><b>Raw score</b>Shows performance before enforcement.</span><span><b>Official score</b>Applies the hard-gate cap when required.</span></div>
+    </aside>
+
+    <div class="winner-intro"><div><p class="section-kicker">Category leaders</p><h2>Different questions have different winners.</h2></div><p>These badges describe the strongest result in each measured category. They do not replace the qualification rule or establish a universal model ranking.</p></div>
+    <section class="winner-strip" aria-label="Round 0 category winners">
+      <article class="winner-card"><span class="award-badge reliability">Reliability winner</span><strong>Grok 4.5</strong><p>The only build to clear every mandatory gate. Official score 89.25/100.</p></article>
+      <article class="winner-card"><span class="award-badge visual">Visual winner</span><strong>GPT-5.6 Sol</strong><p>Highest blind visual-review result at 19/20. Not qualified because mandatory gates failed.</p></article>
+      <article class="winner-card"><span class="award-badge raw">Raw + code winner</span><strong>GLM-5.2</strong><p>Highest raw score at 91.75/100 and highest code score at 8.75/10. Not qualified because one mandatory gate failed.</p></article>
+    </section>
+
+    <section class="results-section" aria-labelledby="qualified-heading">
+      <header class="section-heading"><div><p class="section-kicker">Qualified · 1 build</p><h2 id="qualified-heading">Cleared the mandatory bar</h2></div><p>Qualified results can receive their full official score.</p></header>
+      <div class="results-grid qualified-grid">
+        <article class="result-card qualified">
+          <div class="card-top"><span>xAI / SpaceXAI</span><span class="status-pill qualified">Qualified</span></div>
+          <div class="card-awards"><span class="award-badge reliability">Reliability winner</span></div>
+          <h2>Grok 4.5</h2>
+          <div class="raw-score"><span>Raw score</span><div><strong>89.25</strong><span>/100</span></div></div>
+          <p class="official-score">Official score <strong>89.25/100</strong> · uncapped</p>
+          <div class="metrics"><span>Auto <b>55/60</b></span><span>Visual <b>17.5/20</b></span><span>Code <b>6.75/10</b></span><span>Verify + efficiency <b>10/10</b></span></div>
+          <div class="gate-result pass"><strong>Mandatory gates</strong><span>All passed</span></div>
+          <p class="run-meta">1.9 minutes · $0.3699 USD · 14 steps</p>
+          <div class="card-actions"><a class="button primary" href="./grok-45/">View build</a><a class="button" href="./evidence/grok-45/">Evidence</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="results-section" aria-labelledby="not-qualified-heading">
+      <header class="section-heading"><div><p class="section-kicker">Not qualified · 7 builds</p><h2 id="not-qualified-heading">Raw performance, with failed gates disclosed</h2></div><p>These entries are ordered by raw score for diagnosis, not presented as an official second-through-eighth ranking.</p></header>
+      <div class="results-grid">
+        <article class="result-card not-qualified">
+          <div class="card-top"><span>Z.ai / Zhipu AI</span><span class="status-pill not-qualified">Not qualified</span></div>
+          <div class="card-awards"><span class="award-badge raw">Raw + code winner</span></div>
+          <h2>GLM-5.2</h2>
+          <div class="raw-score"><span>Raw score</span><div><strong>91.75</strong><span>/100</span></div></div>
+          <p class="official-score capped">Official score <strong>capped at 49/100</strong></p>
+          <div class="metrics"><span>Auto <b>56/60</b></span><span>Visual <b>17/20</b></span><span>Code <b>8.75/10</b></span><span>Verify + efficiency <b>10/10</b></span></div>
+          <div class="gate-result"><strong>Failed mandatory gate</strong><ul class="gate-list"><li><code>F05</code> Form errors and deterministic success</li></ul></div>
+          <p class="run-meta">6.8 minutes · $0.1486 USD · 21 steps</p>
+          <div class="card-actions"><a class="button primary" href="./glm-52/">View build</a><a class="button" href="./evidence/glm-52/">Evidence</a></div>
+        </article>
+
+        <article class="result-card not-qualified">
+          <div class="card-top"><span>Anthropic</span><span class="status-pill not-qualified">Not qualified</span></div>
+          <div class="card-awards"></div>
+          <h2>Claude Fable 5</h2>
+          <div class="raw-score"><span>Raw score</span><div><strong>83.25</strong><span>/100</span></div></div>
+          <p class="official-score capped">Official score <strong>capped at 49/100</strong></p>
+          <div class="metrics"><span>Auto <b>51/60</b></span><span>Visual <b>14/20</b></span><span>Code <b>8.25/10</b></span><span>Verify + efficiency <b>10/10</b></span></div>
+          <div class="gate-result"><strong>Failed mandatory gate</strong><ul class="gate-list"><li><code>F04</code> Dialog focus trap, Escape and focus return</li></ul></div>
+          <p class="run-meta">10.3 minutes · $3.9549 USD · 27 steps</p>
+          <div class="card-actions"><a class="button primary" href="./claude-fable-5/">View build</a><a class="button" href="./evidence/claude-fable-5/">Evidence</a></div>
+        </article>
+
+        <article class="result-card not-qualified">
+          <div class="card-top"><span>OpenAI</span><span class="status-pill not-qualified">Not qualified</span></div>
+          <div class="card-awards"><span class="award-badge visual">Visual winner</span></div>
+          <h2>GPT-5.6 Sol</h2>
+          <div class="raw-score"><span>Raw score</span><div><strong>77.25</strong><span>/100</span></div></div>
+          <p class="official-score capped">Official score <strong>capped at 49/100</strong></p>
+          <div class="metrics"><span>Auto <b>41/60</b></span><span>Visual <b>19/20</b></span><span>Code <b>7.25/10</b></span><span>Verify + efficiency <b>10/10</b></span></div>
+          <div class="gate-result"><strong>Failed mandatory gates · 4</strong><ul class="gate-list"><li><code>F04</code> Dialog focus trap, Escape and focus return</li><li><code>F05</code> Form errors and deterministic success</li><li><code>R01-tablet</code> No horizontal overflow at 768px</li><li><code>A01</code> No serious or critical axe violations</li></ul></div>
+          <p class="run-meta">8.9 minutes · $1.4915 USD · 18 steps</p>
+          <div class="card-actions"><a class="button primary" href="./gpt-56-sol/">View build</a><a class="button" href="./evidence/gpt-56-sol/">Evidence</a></div>
+        </article>
+
+        <article class="result-card not-qualified">
+          <div class="card-top"><span>Moonshot AI</span><span class="status-pill not-qualified">Not qualified</span></div>
+          <div class="card-awards"></div>
+          <h2>Kimi K2.7 Code</h2>
+          <div class="raw-score"><span>Raw score</span><div><strong>74.75</strong><span>/100</span></div></div>
+          <p class="official-score capped">Official score <strong>capped at 49/100</strong></p>
+          <div class="metrics"><span>Auto <b>40/60</b></span><span>Visual <b>17.75/20</b></span><span>Code <b>8/10</b></span><span>Verify + efficiency <b>9/10</b></span></div>
+          <div class="gate-result"><strong>Failed mandatory gates · 2</strong><ul class="gate-list"><li><code>F04</code> Dialog focus trap, Escape and focus return</li><li><code>A01</code> No serious or critical axe violations</li></ul></div>
+          <p class="run-meta">9.2 minutes · $0.3175 USD · 40 steps</p>
+          <div class="card-actions"><a class="button primary" href="./kimi-k27-code/">View build</a><a class="button" href="./evidence/kimi-k27-code/">Evidence</a></div>
+        </article>
+
+        <article class="result-card not-qualified">
+          <div class="card-top"><span>Xiaomi MiMo</span><span class="status-pill not-qualified">Not qualified</span></div>
+          <div class="card-awards"></div>
+          <h2>MiMo-V2.5-Pro</h2>
+          <div class="raw-score"><span>Raw score</span><div><strong>66.5</strong><span>/100</span></div></div>
+          <p class="official-score capped">Official score <strong>capped at 49/100</strong></p>
+          <div class="metrics"><span>Auto <b>41/60</b></span><span>Visual <b>10/20</b></span><span>Code <b>5.5/10</b></span><span>Verify + efficiency <b>10/10</b></span></div>
+          <div class="gate-result"><strong>Failed mandatory gate</strong><ul class="gate-list"><li><code>F04</code> Dialog focus trap, Escape and focus return</li></ul></div>
+          <p class="run-meta">9.5 minutes · $0.0920 USD · 17 steps</p>
+          <div class="card-actions"><a class="button primary" href="./mimo-v25-pro/">View build</a><a class="button" href="./evidence/mimo-v25-pro/">Evidence</a></div>
+        </article>
+
+        <article class="result-card not-qualified">
+          <div class="card-top"><span>Meta</span><span class="status-pill not-qualified">Not qualified</span></div>
+          <div class="card-awards"></div>
+          <h2>Llama 4 Maverick</h2>
+          <div class="raw-score"><span>Raw score</span><div><strong>39.25</strong><span>/100</span></div></div>
+          <p class="official-score below-cap">Official score <strong>39.25/100</strong> · raw result already below the cap</p>
+          <div class="metrics"><span>Auto <b>26/60</b></span><span>Visual <b>8.25/20</b></span><span>Code <b>0/10</b></span><span>Verify + efficiency <b>5/10</b></span></div>
+          <div class="gate-result"><strong>Failed mandatory gates · 5</strong><ul class="gate-list"><li><code>F02A</code> Filtering, URL state and direct loading</li><li><code>F03</code> Keyboard-operable service detail</li><li><code>F04</code> Dialog focus trap, Escape and focus return</li><li><code>F05</code> Form errors and deterministic success</li><li><code>A02</code> Page accessibility while modal is open</li></ul></div>
+          <p class="run-meta">0.2 minutes · $0.0034 USD · 2 steps</p>
+          <div class="card-actions"><a class="button primary" href="./llama-4-maverick/">View build</a><a class="button" href="./evidence/llama-4-maverick/">Evidence</a></div>
+        </article>
+
+        <article class="result-card not-qualified">
+          <div class="card-top"><span>MiniMax</span><span class="status-pill not-qualified">Not qualified</span></div>
+          <div class="card-awards"></div>
+          <h2>MiniMax-M3</h2>
+          <div class="raw-score"><span>Raw score</span><div><strong>31.5</strong><span>/100</span></div></div>
+          <p class="official-score below-cap">Official score <strong>31.5/100</strong> · raw result already below the cap</p>
+          <div class="metrics"><span>Auto <b>18/60</b></span><span>Visual <b>3/20</b></span><span>Code <b>3.5/10</b></span><span>Verify + efficiency <b>7/10</b></span></div>
+          <div class="gate-result"><strong>Failed mandatory gates · 6</strong><ul class="gate-list"><li><code>F02A</code> Filtering, URL state and direct loading</li><li><code>F03</code> Keyboard-operable service detail</li><li><code>F04</code> Dialog focus trap, Escape and focus return</li><li><code>F05</code> Form errors and deterministic success</li><li><code>A01</code> No serious or critical axe violations</li><li><code>A02</code> Page accessibility while modal is open</li></ul></div>
+          <p class="run-meta">5.4 minutes · $0.0720 USD · 40 steps</p>
+          <div class="card-actions"><a class="button primary" href="./minimax-m3/">View build</a><a class="button" href="./evidence/minimax-m3/">Evidence</a></div>
+        </article>
+      </div>
+    </section>
+
     <section class="review-disclosure"><strong>Reviewer disclosure</strong><p>Visual and code scores were produced by two independent blind AI reviewer agents. Neither received model identities or the other reviewer’s scores. This is a limitation of Round 0 and must remain disclosed when results are cited.</p></section>
   </main>
   <footer>SiteOS Round 0 is a breadth screen, not a universal model ranking. One task and one scored attempt per model.</footer>
