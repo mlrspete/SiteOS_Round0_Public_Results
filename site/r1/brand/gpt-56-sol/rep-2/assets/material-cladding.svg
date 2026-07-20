@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-labelledby="title">
+  <title id="title">Dark exterior cladding detail</title>
+  <rect width="600" height="800" fill="#222a27"/>
+  <g>
+    <rect x="0" width="68" height="800" fill="#35403b"/><rect x="75" width="54" height="800" fill="#171e1c"/>
+    <rect x="138" width="76" height="800" fill="#303a36"/><rect x="222" width="51" height="800" fill="#171d1b"/>
+    <rect x="281" width="69" height="800" fill="#38423d"/><rect x="358" width="57" height="800" fill="#151b19"/>
+    <rect x="424" width="78" height="800" fill="#303936"/><rect x="510" width="56" height="800" fill="#171e1b"/>
+  </g>
+  <path d="M0 146h600M0 531h600" stroke="#59615d" opacity=".18"/>
+  <path d="m138 0 67 800M424 0l72 800" stroke="#788079" opacity=".08" stroke-width="9"/>
+</svg>

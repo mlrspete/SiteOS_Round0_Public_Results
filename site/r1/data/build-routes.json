@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "modelSlug": "anthropic-claude-fable-5",
+      "publicModelRoute": "claude-fable-5",
+      "brief": "brand",
+      "repetition": 1,
+      "runId": "R-10E01D8437DC8774",
+      "publicPath": "/r1/brand/claude-fable-5/rep-1/"
+    },
+    {
+      "modelSlug": "anthropic-claude-fable-5",
+      "publicModelRoute": "claude-fable-5",
+      "brief": "brand",
+      "repetition": 2,
+      "runId": "R-7B700C41F1183B91",
+      "publicPath": "/r1/brand/claude-fable-5/rep-2/"
+    },
+    {
+      "modelSlug": "moonshot-kimi-k2-7-code",
+      "publicModelRoute": "kimi-k27-code",
+      "brief": "brand",
+      "repetition": 1,
+      "runId": "R-0F6A59C3FE7F26A8",
+      "publicPath": "/r1/brand/kimi-k27-code/rep-1/"
+    },
+    {
+      "modelSlug": "moonshot-kimi-k2-7-code",
+      "publicModelRoute": "kimi-k27-code",
+      "brief": "brand",
+      "repetition": 2,
+      "runId": "R-94C2E046671FCE19",
+      "publicPath": "/r1/brand/kimi-k27-code/rep-2/"
+    },
+    {
+      "modelSlug": "openai-gpt-5-6-sol",
+      "publicModelRoute": "gpt-56-sol",
+      "brief": "brand",
+      "repetition": 1,
+      "runId": "R-D76D7BAD4A7E9E19",
+      "publicPath": "/r1/brand/gpt-56-sol/rep-1/"
+    },
+    {
+      "modelSlug": "openai-gpt-5-6-sol",
+      "publicModelRoute": "gpt-56-sol",
+      "brief": "brand",
+      "repetition": 2,
+      "runId": "R-0C6BEF321B374ED6",
+      "publicPath": "/r1/brand/gpt-56-sol/rep-2/"
+    },
+    {
+      "modelSlug": "xai-grok-4-5",
+      "publicModelRoute": "grok-45",
+      "brief": "brand",
+      "repetition": 1,
+      "runId": "R-3BF0333CB48E4640",
+      "publicPath": "/r1/brand/grok-45/rep-1/"
+    },
+    {
+      "modelSlug": "xai-grok-4-5",
+      "publicModelRoute": "grok-45",
+      "brief": "brand",
+      "repetition": 2,
+      "runId": "R-5D974ECB78E3C28D",
+      "publicPath": "/r1/brand/grok-45/rep-2/"
+    },
+    {
+      "modelSlug": "anthropic-claude-fable-5",
+      "publicModelRoute": "claude-fable-5",
+      "brief": "launch",
+      "repetition": 1,
+      "runId": "R-82683F8E67FE9270",
+      "publicPath": "/r1/launch/claude-fable-5/rep-1/"
+    },
+    {
+      "modelSlug": "anthropic-claude-fable-5",
+      "publicModelRoute": "claude-fable-5",
+      "brief": "launch",
+      "repetition": 2,
+      "runId": "R-91249ADFF45F914C",
+      "publicPath": "/r1/launch/claude-fable-5/rep-2/"
+    },
+    {
+      "modelSlug": "moonshot-kimi-k2-7-code",
+      "publicModelRoute": "kimi-k27-code",
+      "brief": "launch",
+      "repetition": 1,
+      "runId": "R-A1AF0A57A716EE88",
+      "publicPath": "/r1/launch/kimi-k27-code/rep-1/"
+    },
+    {
+      "modelSlug": "moonshot-kimi-k2-7-code",
+      "publicModelRoute": "kimi-k27-code",
+      "brief": "launch",
+      "repetition": 2,
+      "runId": "R-28E79AD761BB6C96",
+      "publicPath": "/r1/launch/kimi-k27-code/rep-2/"
+    },
+    {
+      "modelSlug": "openai-gpt-5-6-sol",
+      "publicModelRoute": "gpt-56-sol",
+      "brief": "launch",
+      "repetition": 1,
+      "runId": "R-0B8CF615782283DC",
+      "publicPath": "/r1/launch/gpt-56-sol/rep-1/"
+    },
+    {
+      "modelSlug": "openai-gpt-5-6-sol",
+      "publicModelRoute": "gpt-56-sol",
+      "brief": "launch",
+      "repetition": 2,
+      "runId": "R-7C02B5E5628E0603",
+      "publicPath": "/r1/launch/gpt-56-sol/rep-2/"
+    },
+    {
+      "modelSlug": "xai-grok-4-5",
+      "publicModelRoute": "grok-45",
+      "brief": "launch",
+      "repetition": 1,
+      "runId": "R-BE685C974A688FE4",
+      "publicPath": "/r1/launch/grok-45/rep-1/"
+    },
+    {
+      "modelSlug": "xai-grok-4-5",
+      "publicModelRoute": "grok-45",
+      "brief": "launch",
+      "repetition": 2,
+      "runId": "R-B767ADE9AAF9D667",
+      "publicPath": "/r1/launch/grok-45/rep-2/"
+    },
+    {
+      "modelSlug": "anthropic-claude-fable-5",
+      "publicModelRoute": "claude-fable-5",
+      "brief": "ops",
+      "repetition": 1,
+      "runId": "R-83D5103BA680801E",
+      "publicPath": "/r1/ops/claude-fable-5/rep-1/"
+    },
+    {
+      "modelSlug": "anthropic-claude-fable-5",
+      "publicModelRoute": "claude-fable-5",
+      "brief": "ops",
+      "repetition": 2,
+      "runId": "R-F666AF9B1303CC49",
+      "publicPath": "/r1/ops/claude-fable-5/rep-2/"
+    },
+    {
+      "modelSlug": "moonshot-kimi-k2-7-code",
+      "publicModelRoute": "kimi-k27-code",
+      "brief": "ops",
+      "repetition": 1,
+      "runId": "R-370372A725C7469D",
+      "publicPath": "/r1/ops/kimi-k27-code/rep-1/"
+    },
+    {
+      "modelSlug": "moonshot-kimi-k2-7-code",
+      "publicModelRoute": "kimi-k27-code",
+      "brief": "ops",
+      "repetition": 2,
+      "runId": "R-AE135933F6424607",
+      "publicPath": "/r1/ops/kimi-k27-code/rep-2/"
+    },
+    {
+      "modelSlug": "openai-gpt-5-6-sol",
+      "publicModelRoute": "gpt-56-sol",
+      "brief": "ops",
+      "repetition": 1,
+      "runId": "R-E80FFA9F793692DF",
+      "publicPath": "/r1/ops/gpt-56-sol/rep-1/"
+    },
+    {
+      "modelSlug": "openai-gpt-5-6-sol",
+      "publicModelRoute": "gpt-56-sol",
+      "brief": "ops",
+      "repetition": 2,
+      "runId": "R-45F14737D7DF10B4",
+      "publicPath": "/r1/ops/gpt-56-sol/rep-2/"
+    },
+    {
+      "modelSlug": "xai-grok-4-5",
+      "publicModelRoute": "grok-45",
+      "brief": "ops",
+      "repetition": 1,
+      "runId": "R-E5C6D87A9B1BF429",
+      "publicPath": "/r1/ops/grok-45/rep-1/"
+    },
+    {
+      "modelSlug": "xai-grok-4-5",
+      "publicModelRoute": "grok-45",
+      "brief": "ops",
+      "repetition": 2,
+      "runId": "R-DA6B2F9827A61213",
+      "publicPath": "/r1/ops/grok-45/rep-2/"
+    }
+  ]
+}

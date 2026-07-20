@@ -14,3 +14,5 @@ The original model worktrees were not modified. Route-aware builds were produced
 This benchmark is one task and one scored attempt per model. It is a breadth screen, not a universal model ranking.
 
 Round 1 adds repeated results across three briefs. Its dashboard reads the frozen canonical dataset from `site/r1/data/round1-results.json`; no result values are recalculated by the website.
+
+All 24 Round 1 generated websites are independently inspectable at `/r1/<brief>/<model-route>/rep-<n>/`. These are unmodified benchmark outputs built from temporary copies of the authoritative worktrees.

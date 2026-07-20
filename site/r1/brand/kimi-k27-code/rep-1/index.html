@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serein — Modular backyard studios</title>
+    <meta name="description" content="Serein designs modular backyard studios for focused work, making and hosting.">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-testid="site-header" id="header">
+      <div class="header-inner">
+        <a class="brand" href="#" aria-label="Serein home">Serein</a>
+        <nav class="site-nav" aria-label="Primary">
+          <button class="mobile-menu-toggle" data-testid="mobile-menu-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+            <span class="menu-bar" aria-hidden="true"></span>
+            <span class="menu-bar" aria-hidden="true"></span>
+          </button>
+          <div class="nav-menu" id="nav-menu">
+            <a href="#studios">Studios</a>
+            <a href="#approach">Approach</a>
+            <a href="#process">Process</a>
+            <a href="#questions">Questions</a>
+            <button class="nav-cta" data-testid="studio-enquiry-open" type="button">Plan your studio</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="app">
+      <section class="hero" id="hero" aria-labelledby="hero-heading">
+        <div class="hero-grid">
+          <div class="hero-text">
+            <span class="eyebrow">Modular rooms for considered living</span>
+            <h1 id="hero-heading">A room for the work that matters.</h1>
+            <p class="lead">Serein creates compact backyard studios with a quiet architectural character. Choose a proven footprint, then shape the interior around focused work, making or unhurried hosting.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#studios">Compare the studios</a>
+              <a class="btn btn-secondary" href="#process">See how it works</a>
+            </div>
+            <p class="supporting-note">Designed as a room first—not a shed dressed up later.</p>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-plan">
+              <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract studio plan">
+                <rect x="10" y="10" width="380" height="240" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="10" y1="80" x2="390" y2="80" stroke="currentColor" stroke-width="0.75"/>
+                <line x1="10" y1="180" x2="390" y2="180" stroke="currentColor" stroke-width="0.75"/>
+                <line x1="120" y1="10" x2="120" y2="250" stroke="currentColor" stroke-width="0.75"/>
+                <rect x="24" y="94" width="80" height="72" fill="currentColor" fill-opacity="0.08"/>
+                <circle cx="300" cy="130" r="24" fill="currentColor" fill-opacity="0.12"/>
+                <path d="M 150 230 L 180 230 L 180 250" fill="none" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section studios" id="studios" aria-labelledby="studios-heading">
+        <div class="section-header">
+          <span class="eyebrow">Three proven footprints</span>
+          <h2 id="studios-heading">Start with the way you want to use the room.</h2>
+        </div>
+
+        <div class="studio-explorer" data-testid="studio-explorer" role="region" aria-label="Studio model explorer">
+          <div class="studio-index">
+            <button class="studio-card" data-testid="studio-focus" data-model="focus" type="button" aria-pressed="false">
+              <span class="studio-label">Focused work</span>
+              <span class="studio-name">Focus 12</span>
+              <span class="studio-size">12 m² · 3.0 × 4.0 m</span>
+            </button>
+            <button class="studio-card" data-testid="studio-field" data-model="field" type="button" aria-pressed="false">
+              <span class="studio-label">Work + make</span>
+              <span class="studio-name">Field 18</span>
+              <span class="studio-size">18 m² · 3.6 × 5.0 m</span>
+            </button>
+            <button class="studio-card" data-testid="studio-hearth" data-model="hearth" type="button" aria-pressed="false">
+              <span class="studio-label">Host + retreat</span>
+              <span class="studio-name">Hearth 24</span>
+              <span class="studio-size">24 m² · 4.0 × 6.0 m</span>
+            </button>
+          </div>
+
+          <div class="studio-stage" data-testid="studio-selection" aria-live="polite">
+            <div class="stage-media">
+              <div class="stage-exterior" id="stage-exterior"></div>
+              <div class="stage-interior" id="stage-interior"></div>
+            </div>
+            <div class="stage-copy">
+              <h3 id="stage-heading">Focus 12</h3>
+              <p class="stage-summary" id="stage-summary">A compact, single-purpose studio for deep work, consultations or study.</p>
+              <p class="stage-detail" id="stage-detail">A full-height work wall, concealed storage zone and one clear outlook keep the room composed when the working day is not.</p>
+              <div class="stage-plan-wrap">
+                <div class="stage-plan" id="stage-plan"></div>
+              </div>
+              <button class="btn btn-primary stage-choose" id="stage-choose" type="button">Choose Focus</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section approach" id="approach" aria-labelledby="approach-heading">
+        <div class="approach-grid">
+          <div class="approach-sticky">
+            <span class="eyebrow">Built from the inside out</span>
+            <h2 id="approach-heading">Useful space, quiet materials, no decorative noise.</h2>
+          </div>
+          <div class="approach-body">
+            <div class="principles">
+              <article class="principle">
+                <h3>One clear purpose</h3>
+                <p>Every plan begins with the activity that needs the room. Openings, storage and services support that use before visual gestures are added.</p>
+              </article>
+              <article class="principle">
+                <h3>A restrained material set</h3>
+                <p>Durable exterior cladding, warm internal lining and honest junctions create character through proportion and texture rather than applied decoration.</p>
+              </article>
+              <article class="principle">
+                <h3>Adaptable over time</h3>
+                <p>Furniture-ready walls and a simple service strategy allow the studio to move from office to workshop, retreat or guest room as the household changes.</p>
+              </article>
+            </div>
+            <div class="material-strip" aria-label="Material details">
+              <figure class="material">
+                <div class="material-swatch" style="background:linear-gradient(135deg,#c4b6a6 0%,#a9957e 100%)"></div>
+                <figcaption>Warm internal lining</figcaption>
+              </figure>
+              <figure class="material">
+                <div class="material-swatch" style="background:linear-gradient(135deg,#4a4a4a 0%,#2b2b2b 100%)"></div>
+                <figcaption>Dark exterior cladding</figcaption>
+              </figure>
+              <figure class="material">
+                <div class="material-swatch" style="background:linear-gradient(135deg,#e8e0d4 0%,#d0c4b4 100%)"></div>
+                <figcaption>Honest junctions</figcaption>
+              </figure>
+            </div>
+            <blockquote class="long-copy">
+              <p>A small room has no spare space for unresolved decisions. Door swings, glare, storage depth, power locations, acoustic separation and the view from a seated position all compete inside the same compact envelope. Serein treats those constraints as the design brief: each standard footprint establishes a disciplined starting point while leaving enough flexibility for the room to feel personal, useful and calm.</p>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section class="section process" id="process" aria-labelledby="process-heading">
+        <div class="section-header">
+          <span class="eyebrow">A legible path from idea to room</span>
+          <h2 id="process-heading">Four stages, with the important decisions made early.</h2>
+        </div>
+        <ol class="process-list">
+          <li class="process-step">
+            <span class="process-number">01</span>
+            <h3>Fit check</h3>
+            <p>We confirm intended use, access, broad site constraints and the most suitable footprint.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-number">02</span>
+            <h3>Studio plan</h3>
+            <p>You select the internal arrangement, material direction and service positions from a controlled set of options.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-number">03</span>
+            <h3>Site confirmation</h3>
+            <p>The concept is checked against measured site information before production details are finalized.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-number">04</span>
+            <h3>Delivery plan</h3>
+            <p>You receive a clear summary of scope, responsibilities and the next project steps.</p>
+          </li>
+        </ol>
+        <p class="disclosure">This benchmark concept does not represent a real building supplier. Planning, site, engineering and construction requirements would need project-specific professional advice.</p>
+      </section>
+
+      <section class="section questions" id="questions" aria-labelledby="questions-heading">
+        <div class="section-header">
+          <h2 id="questions-heading">Common questions</h2>
+        </div>
+        <div class="questions-list" data-testid="questions">
+          <details class="disclosure-item">
+            <summary>Can I use a different footprint?</summary>
+            <p>The three footprints are the starting point for this concept. The enquiry should capture constraints rather than promise custom structural work.</p>
+          </details>
+          <details class="disclosure-item">
+            <summary>Is the interior fixed?</summary>
+            <p>No. Each model has an organizing idea, but storage, desk and utility zones can respond to the intended use.</p>
+          </details>
+          <details class="disclosure-item">
+            <summary>What should I prepare before enquiring?</summary>
+            <p>Your preferred model, intended use, postcode, approximate access conditions and any timing constraint are enough for an initial conversation.</p>
+          </details>
+          <details class="disclosure-item">
+            <summary>Does this page provide a quote?</summary>
+            <p>No. The form records a project enquiry and returns a deterministic confirmation only.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="closing-cta" id="closing" aria-labelledby="closing-heading">
+        <span class="eyebrow">Make the next room count</span>
+        <h2 id="closing-heading">Choose a footprint. Tell us what the room needs to make possible.</h2>
+        <button class="btn btn-primary" data-testid="studio-enquiry-open" type="button">Plan your studio</button>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Serein — Modular rooms for considered living</p>
+    </footer>
+
+    <dialog class="enquiry-dialog" data-testid="studio-enquiry-form" aria-labelledby="enquiry-heading" aria-modal="true">
+      <div class="dialog-backdrop" data-dialog-close></div>
+      <div class="dialog-panel">
+        <div class="dialog-header">
+          <span class="eyebrow">Plan your studio</span>
+          <h2 id="enquiry-heading">Tell us what the room needs to make possible.</h2>
+          <button class="dialog-close" data-dialog-close aria-label="Close enquiry" type="button">×</button>
+        </div>
+        <form class="enquiry-form" id="enquiry-form" novalidate>
+          <div class="form-group">
+            <label for="enquiry-name">Name <span aria-hidden="true">*</span></label>
+            <input type="text" id="enquiry-name" name="name" autocomplete="name" required>
+            <span class="error" id="error-name"></span>
+          </div>
+          <div class="form-group">
+            <label for="enquiry-email">Email <span aria-hidden="true">*</span></label>
+            <input type="email" id="enquiry-email" name="email" autocomplete="email" required>
+            <span class="error" id="error-email"></span>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="enquiry-postcode">Postcode <span aria-hidden="true">*</span></label>
+              <input type="text" id="enquiry-postcode" name="postcode" inputmode="numeric" autocomplete="postal-code" required>
+              <span class="error" id="error-postcode"></span>
+            </div>
+            <div class="form-group">
+              <label for="enquiry-studio">Preferred studio <span aria-hidden="true">*</span></label>
+              <select id="enquiry-studio" name="studio" required>
+                <option value="">Select a model</option>
+                <option value="focus">Focus 12</option>
+                <option value="field">Field 18</option>
+                <option value="hearth">Hearth 24</option>
+              </select>
+              <span class="error" id="error-studio"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="enquiry-use">Intended use <span aria-hidden="true">*</span></label>
+            <input type="text" id="enquiry-use" name="use" required>
+            <span class="error" id="error-use"></span>
+          </div>
+          <div class="form-group">
+            <label for="enquiry-note">Project note <span aria-hidden="true">*</span></label>
+            <textarea id="enquiry-note" name="note" rows="5" minlength="30" required></textarea>
+            <span class="hint">At least 30 characters</span>
+            <span class="error" id="error-note"></span>
+          </div>
+          <button class="btn btn-primary" type="submit">Send enquiry</button>
+        </form>
+        <div class="enquiry-success" data-testid="studio-enquiry-success" role="status" aria-live="polite" hidden>
+          <p>Your studio note is ready. Serein would use these details to prepare the first fit-check conversation.</p>
+        </div>
+      </div>
+    </dialog>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

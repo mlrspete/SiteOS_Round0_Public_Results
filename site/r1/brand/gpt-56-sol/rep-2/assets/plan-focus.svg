@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title">
+  <title id="title">Focus 12 plan diagram</title>
+  <g fill="none" stroke="#17211f">
+    <rect x="154" y="84" width="592" height="452" stroke-width="18"/>
+    <path d="M214 130v360M214 220h110M214 327h110M214 435h110" stroke-width="7"/>
+    <path d="M478 536v-121a121 121 0 0 1 121 121" stroke-width="5"/>
+    <path d="M348 145h330v75H348z" stroke-width="5"/>
+    <path d="M412 307h204v84H412zM432 391v61M594 391v61" stroke-width="5"/>
+    <path d="M746 207h-22M746 401h-22" stroke="#d95f35" stroke-width="14"/>
+  </g>
+  <g fill="#17211f" font-family="Arial, sans-serif" font-size="22"><text x="154" y="56">3.0 M</text><text x="768" y="104" transform="rotate(90 768 104)">4.0 M</text></g>
+  <g fill="#d95f35"><circle cx="365" cy="349" r="10"/><circle cx="514" cy="349" r="10"/><circle cx="663" cy="349" r="10"/></g>
+</svg>

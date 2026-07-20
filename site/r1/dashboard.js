@@ -12,6 +12,8 @@ const percent=value=>`${Math.round(Number(value)*100)}%`;
 const minutes=value=>`${fmt(Number(value)/60000,1)} min`;
 const name=slug=>modelNames[slug]||slug;
 const cell=(tag,text,attrs='')=>`<${tag}${attrs}>${text}</${tag}>`;
+const modelRoutes={'openai-gpt-5-6-sol':'gpt-56-sol','xai-grok-4-5':'grok-45','anthropic-claude-fable-5':'claude-fable-5','moonshot-kimi-k2-7-code':'kimi-k27-code'};
+const buildPath=run=>`/r1/${run.briefId}/${modelRoutes[run.modelSlug]}/rep-${run.repetition}/`;
 
 async function load(){
   const response=await fetch('./data/round1-results.json',{cache:'no-store'});
@@ -28,29 +30,30 @@ function render(data){
   document.querySelector('#highest-model').textContent=name(data.standings[0].modelSlug);
   const stats=[['Valid runs',data.validRuns],['Models',models],['Briefs',briefs],['Repetitions / cell',repetitions],['Invalid runs',data.invalidRuns],['Targeted adjudications',data.adjudications.length],['Qualified winners',data.standings.filter(row=>row.suiteGatePassRate>0).length]];
   document.querySelector('#hero-stats').innerHTML=stats.map(([label,value])=>`<div><dt>${label}</dt><dd>${value}</dd></div>`).join('');
-  renderStandings(data.standings);
-  renderBriefs(data.briefCells,data.standings);
+  renderStandings(data.standings,data.runs);
+  renderBriefs(data.briefCells,data.standings,data.runs);
   renderComponents(data.standings);
   renderRuns(data.runs,data.standings);
   const counts=data.adjudications.reduce((result,row)=>({...result,[row.role]:(result[row.role]||0)+1}),{});
   document.querySelector('#adjudication-summary').innerHTML=Object.entries(counts).map(([role,count])=>`<span><strong>${count}</strong> ${role} adjudication</span>`).join('');
 }
 
-function renderStandings(rows){
-  const head=['Rank','Model','Official /100','Raw /100','Automated /60','Visual /20','Code /10','Verification /5','Efficiency /5','Gate pass','Coverage','Consistency /100','Median cost','Status'];
-  const body=rows.map(row=>`<tr>${cell('td',row.rank)}${cell('td',name(row.modelSlug),' class="model-cell"')}${cell('td',fmt(row.aggregateOfficial))}${cell('td',fmt(row.aggregateRaw))}${cell('td',fmt(row.components.automated))}${cell('td',fmt(row.components.visual))}${cell('td',fmt(row.components.code))}${cell('td',fmt(row.components.verification))}${cell('td',fmt(row.components.efficiency))}${cell('td',percent(row.suiteGatePassRate))}${cell('td',`${row.categoryCoverage}/3`)}${cell('td',fmt(row.consistencyIndex))}${cell('td',money(row.medianCostUsd))}${cell('td','Not qualified',' class="not-qualified"')}</tr>`).join('');
+function renderStandings(rows,runs){
+  const head=['Rank','Model','Official /100','Raw /100','Automated /60','Visual /20','Code /10','Verification /5','Efficiency /5','Gate pass','Coverage','Consistency /100','Median cost','Status','Live builds'];
+  const buildMenu=modelSlug=>`<details class="build-menu"><summary>View builds</summary><div class="build-link-groups">${['brand','ops','launch'].map(brief=>{const matches=runs.filter(run=>run.modelSlug===modelSlug&&run.briefId===brief).sort((a,b)=>a.repetition-b.repetition);return `<span><strong>${briefNames[brief]}</strong>${matches.map(run=>`<a href="${buildPath(run)}">Rep ${run.repetition}</a>`).join('')}</span>`}).join('')}</div></details>`;
+  const body=rows.map(row=>`<tr>${cell('td',row.rank)}${cell('td',name(row.modelSlug),' class="model-cell"')}${cell('td',fmt(row.aggregateOfficial))}${cell('td',fmt(row.aggregateRaw))}${cell('td',fmt(row.components.automated))}${cell('td',fmt(row.components.visual))}${cell('td',fmt(row.components.code))}${cell('td',fmt(row.components.verification))}${cell('td',fmt(row.components.efficiency))}${cell('td',percent(row.suiteGatePassRate))}${cell('td',`${row.categoryCoverage}/3`)}${cell('td',fmt(row.consistencyIndex))}${cell('td',money(row.medianCostUsd))}${cell('td','Not qualified',' class="not-qualified"')}${cell('td',buildMenu(row.modelSlug))}</tr>`).join('');
   document.querySelector('#standings-table').innerHTML=`<caption>Round 1 overall model standings</caption><thead><tr>${head.map(value=>cell('th',value,' scope="col"')).join('')}</tr></thead><tbody>${body}</tbody>`;
 }
 
-function renderBriefs(cells,standings){
+function renderBriefs(cells,standings,runs){
   const tabs=document.querySelector('#brief-tabs');
   tabs.innerHTML=['brand','ops','launch'].map((brief,index)=>`<button type="button" role="tab" id="tab-${brief}" aria-controls="brief-table" aria-selected="${index===0}" data-brief="${brief}">${briefNames[brief]}</button>`).join('');
   const rank=new Map(standings.map(row=>[row.modelSlug,row.rank]));
   const draw=brief=>{
     tabs.querySelectorAll('button').forEach(button=>button.setAttribute('aria-selected',String(button.dataset.brief===brief)));
     const rows=cells.filter(row=>row.briefId===brief).sort((a,b)=>rank.get(a.modelSlug)-rank.get(b.modelSlug));
-    const head=['Model','Official','Raw','Automated','Visual','Code','Verification','Efficiency','Spread','Cost range','Gate pass'];
-    const body=rows.map(row=>`<tr>${cell('td',name(row.modelSlug),' class="model-cell"')}${cell('td',fmt(row.officialScore))}${cell('td',fmt(row.rawScore))}${cell('td',fmt(row.automated))}${cell('td',fmt(row.visual))}${cell('td',fmt(row.code))}${cell('td',fmt(row.verification))}${cell('td',fmt(row.efficiency))}${cell('td',fmt(row.scoreSpread))}${cell('td',`${money(row.costRangeUsd[0])}–${money(row.costRangeUsd[1])}`)}${cell('td',percent(row.gatePassRate))}</tr>`).join('');
+    const head=['Model','Official','Raw','Automated','Visual','Code','Verification','Efficiency','Spread','Cost range','Gate pass','Live builds'];
+    const body=rows.map(row=>{const live=runs.filter(run=>run.modelSlug===row.modelSlug&&run.briefId===brief).sort((a,b)=>a.repetition-b.repetition).map(run=>`<a class="build-link compact" href="${buildPath(run)}">Rep ${run.repetition}</a>`).join('');return `<tr>${cell('td',name(row.modelSlug),' class="model-cell"')}${cell('td',fmt(row.officialScore))}${cell('td',fmt(row.rawScore))}${cell('td',fmt(row.automated))}${cell('td',fmt(row.visual))}${cell('td',fmt(row.code))}${cell('td',fmt(row.verification))}${cell('td',fmt(row.efficiency))}${cell('td',fmt(row.scoreSpread))}${cell('td',`${money(row.costRangeUsd[0])}–${money(row.costRangeUsd[1])}`)}${cell('td',percent(row.gatePassRate))}${cell('td',live)}</tr>`}).join('');
     document.querySelector('#brief-table').innerHTML=`<caption id="brief-caption">${briefNames[brief]} scores by model</caption><thead><tr>${head.map(value=>cell('th',value,' scope="col"')).join('')}</tr></thead><tbody>${body}</tbody>`;
   };
   tabs.addEventListener('click',event=>{if(event.target.matches('[data-brief]'))draw(event.target.dataset.brief)});
@@ -74,8 +77,8 @@ function renderRuns(runs,standings){
   const draw=()=>{
     const filtered=runs.filter(row=>(modelFilter.value==='all'||row.modelSlug===modelFilter.value)&&(briefFilter.value==='all'||row.briefId===briefFilter.value));
     document.querySelector('#run-count').textContent=`Showing ${filtered.length} of ${runs.length} runs`;
-    const head=['Model','Brief','Rep','Official','Raw','Auto','Visual','Code','Verify','Efficiency','Cap','Failed gates','Cost','Elapsed','Advanced evidence'];
-    const body=filtered.map(row=>`<tr>${cell('td',name(row.modelSlug),' class="model-cell"')}${cell('td',briefNames[row.briefId])}${cell('td',row.repetition)}${cell('td',fmt(row.officialScore))}${cell('td',fmt(row.rawScore))}${cell('td',fmt(row.components.automated))}${cell('td',fmt(row.components.visual))}${cell('td',fmt(row.components.code))}${cell('td',fmt(row.components.verification))}${cell('td',fmt(row.components.efficiency))}${cell('td',row.hardGateCapped?'<span class="cap-badge">Applied</span>':'No')}${cell('td',`<ul class="gate-list">${row.failedGates.map(gate=>`<li>${gate}</li>`).join('')}</ul>`)}${cell('td',money(row.costUsd))}${cell('td',minutes(row.elapsedMs))}${cell('td',`<details><summary>IDs and review detail</summary><dl><dt>Candidate</dt><dd>${row.candidateCode}</dd><dt>Run</dt><dd>${row.runId}</dd><dt>Visual reviews</dt><dd>${row.reviewAggregates.visual.reviewCount}</dd><dt>Code reviews</dt><dd>${row.reviewAggregates.code.reviewCount}</dd></dl></details>`)}</tr>`).join('');
+    const head=['Model','Brief','Rep','Live build','Official','Raw','Auto','Visual','Code','Verify','Efficiency','Cap','Failed gates','Cost','Elapsed','Advanced evidence'];
+    const body=filtered.map(row=>`<tr>${cell('td',name(row.modelSlug),' class="model-cell"')}${cell('td',briefNames[row.briefId])}${cell('td',row.repetition)}${cell('td',`<a class="build-link" href="${buildPath(row)}">View build</a>`)}${cell('td',fmt(row.officialScore))}${cell('td',fmt(row.rawScore))}${cell('td',fmt(row.components.automated))}${cell('td',fmt(row.components.visual))}${cell('td',fmt(row.components.code))}${cell('td',fmt(row.components.verification))}${cell('td',fmt(row.components.efficiency))}${cell('td',row.hardGateCapped?'<span class="cap-badge">Applied</span>':'No')}${cell('td',`<ul class="gate-list">${row.failedGates.map(gate=>`<li>${gate}</li>`).join('')}</ul>`)}${cell('td',money(row.costUsd))}${cell('td',minutes(row.elapsedMs))}${cell('td',`<details><summary>IDs and review detail</summary><dl><dt>Candidate</dt><dd>${row.candidateCode}</dd><dt>Run</dt><dd>${row.runId}</dd><dt>Visual reviews</dt><dd>${row.reviewAggregates.visual.reviewCount}</dd><dt>Code reviews</dt><dd>${row.reviewAggregates.code.reviewCount}</dd></dl></details>`)}</tr>`).join('');
     document.querySelector('#runs-table').innerHTML=`<caption>Round 1 run-level scores and gate outcomes</caption><thead><tr>${head.map(value=>cell('th',value,' scope="col"')).join('')}</tr></thead><tbody>${body}</tbody>`;
   };
   modelFilter.addEventListener('change',draw);briefFilter.addEventListener('change',draw);draw();
