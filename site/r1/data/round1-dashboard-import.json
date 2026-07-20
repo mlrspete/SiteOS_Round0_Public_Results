@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "dataset": "siteos-round1",
+  "standings": [
+    {
+      "modelSlug": "openai-gpt-5-6-sol",
+      "aggregateRaw": 53.416666666666664,
+      "aggregateOfficial": 48.583333333333336,
+      "components": {
+        "automated": 15.5,
+        "visual": 18.75,
+        "code": 9.333333333333334,
+        "verification": 5.0,
+        "efficiency": 4.833333333333333
+      },
+      "suiteGatePassRate": 0.0,
+      "categoryCoverage": 0,
+      "consistencyIndex": 96.83333333333333,
+      "medianCostUsd": 1.2366736249999981,
+      "totalCostUsd": 7.53688299999999,
+      "medianElapsedMs": 425554.0,
+      "rank": 1
+    },
+    {
+      "modelSlug": "xai-grok-4-5",
+      "aggregateRaw": 48.5,
+      "aggregateOfficial": 47.333333333333336,
+      "components": {
+        "automated": 13.666666666666666,
+        "visual": 16.333333333333332,
+        "code": 8.5,
+        "verification": 5.0,
+        "efficiency": 5.0
+      },
+      "suiteGatePassRate": 0.0,
+      "categoryCoverage": 0,
+      "consistencyIndex": 95.33333333333333,
+      "medianCostUsd": 0.3226673999999994,
+      "totalCostUsd": 1.9917575999999957,
+      "medianElapsedMs": 313111.5,
+      "rank": 2
+    },
+    {
+      "modelSlug": "anthropic-claude-fable-5",
+      "aggregateRaw": 47.5,
+      "aggregateOfficial": 46.083333333333336,
+      "components": {
+        "automated": 16.666666666666668,
+        "visual": 12.0,
+        "code": 9.166666666666666,
+        "verification": 5.0,
+        "efficiency": 4.666666666666667
+      },
+      "suiteGatePassRate": 0.0,
+      "categoryCoverage": 0,
+      "consistencyIndex": 91.33333333333333,
+      "medianCostUsd": 5.319225250000001,
+      "totalCostUsd": 30.311819500000006,
+      "medianElapsedMs": 839674.5,
+      "rank": 3
+    },
+    {
+      "modelSlug": "moonshot-kimi-k2-7-code",
+      "aggregateRaw": 42.75,
+      "aggregateOfficial": 41.666666666666664,
+      "components": {
+        "automated": 14.333333333333334,
+        "visual": 11.666666666666666,
+        "code": 6.75,
+        "verification": 5.0,
+        "efficiency": 5.0
+      },
+      "suiteGatePassRate": 0.0,
+      "categoryCoverage": 0,
+      "consistencyIndex": 90.83333333333333,
+      "medianCostUsd": 0.22982077499999853,
+      "totalCostUsd": 1.7411630099999957,
+      "medianElapsedMs": 650565.5,
+      "rank": 4
+    }
+  ],
+  "briefCells": [
+    {
+      "modelSlug": "anthropic-claude-fable-5",
+      "briefId": "brand",
+      "runs": 2,
+      "rawScore": 49.5,
+      "officialScore": 49.0,
+      "automated": 21.0,
+      "visual": 10.0,
+      "code": 9.0,
+      "verification": 5.0,
+      "efficiency": 4.5,
+      "gatePassRate": 0.0,
+      "scoreSpread": 1.0,
+      "costMedianUsd": 5.750725500000001,
+      "costRangeUsd": [
+        5.1843605,
+        6.317090500000001
+      ]
+    },
+    {
+      "modelSlug": "anthropic-claude-fable-5",
+      "briefId": "ops",
+      "runs": 2,
+      "rawScore": 47.25,
+      "officialScore": 43.75,
+      "automated": 16.0,
+      "visual": 12.75,
+      "code": 9.0,
+      "verification": 5.0,
+      "efficiency": 4.5,
+      "gatePassRate": 0.0,
+      "scoreSpread": 17.5,
+      "costMedianUsd": 5.6498662500000005,
+      "costRangeUsd": [
+        5.454090000000001,
+        5.8456425
+      ]
+    },
+    {
+      "modelSlug": "anthropic-claude-fable-5",
+      "briefId": "launch",
+      "runs": 2,
+      "rawScore": 45.75,
+      "officialScore": 45.5,
+      "automated": 13.0,
+      "visual": 13.25,
+      "code": 9.5,
+      "verification": 5.0,
+      "efficiency": 5.0,
+      "gatePassRate": 0.0,
+      "scoreSpread": 7.5,
+      "costMedianUsd": 3.755318000000002,
+      "costRangeUsd": [
+        2.956907,
+        4.553729000000004
+      ]
+    },
+    {
+      "modelSlug": "moonshot-kimi-k2-7-code",
+      "briefId": "brand",
+      "runs": 2,
+      "rawScore": 48.0,
+      "officialScore": 44.75,
+      "automated": 18.0,
+      "visual": 12.25,
+      "code": 7.75,
+      "verification": 5.0,
+      "efficiency": 5.0,
+      "gatePassRate": 0.0,
+      "scoreSpread": 15.0,
+      "costMedianUsd": 0.20442443499999996,
+      "costRangeUsd": [
+        0.18951530000000005,
+        0.21933356999999987
+      ]
+    },
+    {
+      "modelSlug": "moonshot-kimi-k2-7-code",
+      "briefId": "ops",
+      "runs": 2,
+      "rawScore": 33.75,
+      "officialScore": 33.75,
+      "automated": 13.0,
+      "visual": 6.25,
+      "code": 4.5,
+      "verification": 5.0,
+      "efficiency": 5.0,
+      "gatePassRate": 0.0,
+      "scoreSpread": 9.5,
+      "costMedianUsd": 0.2507655749999993,
+      "costRangeUsd": [
+        0.07047401999999892,
+        0.4310571299999997
+      ]
+    },
+    {
+      "modelSlug": "moonshot-kimi-k2-7-code",
+      "briefId": "launch",
+      "runs": 2,
+      "rawScore": 46.5,
+      "officialScore": 46.5,
+      "automated": 12.0,
+      "visual": 16.5,
+      "code": 8.0,
+      "verification": 5.0,
+      "efficiency": 5.0,
+      "gatePassRate": 0.0,
+      "scoreSpread": 3.0,
+      "costMedianUsd": 0.4153914949999986,
+      "costRangeUsd": [
+        0.2403079799999972,
+        0.59047501
+      ]
+    },
+    {
+      "modelSlug": "openai-gpt-5-6-sol",
+      "briefId": "brand",
+      "runs": 2,
+      "rawScore": 56.25,
+      "officialScore": 49.0,
+      "automated": 18.5,
+      "visual": 18.75,
+      "code": 9.5,
+      "verification": 5.0,
+      "efficiency": 4.5,
+      "gatePassRate": 0.0,
+      "scoreSpread": 2.5,
+      "costMedianUsd": 1.5184882499999983,
+      "costRangeUsd": [
+        1.41371725,
+        1.6232592499999967
+      ]
+    },
+    {
+      "modelSlug": "openai-gpt-5-6-sol",
+      "briefId": "ops",
+      "runs": 2,
+      "rawScore": 54.75,
+      "officialScore": 49.0,
+      "automated": 17.0,
+      "visual": 18.75,
+      "code": 9.0,
+      "verification": 5.0,
+      "efficiency": 5.0,
+      "gatePassRate": 0.0,
+      "scoreSpread": 1.5,
+      "costMedianUsd": 1.140810874999999,
+      "costRangeUsd": [
+        1.1343345,
+        1.147287249999998
+      ]
+    },
+    {
+      "modelSlug": "openai-gpt-5-6-sol",
+      "briefId": "launch",
+      "runs": 2,
+      "rawScore": 49.25,
+      "officialScore": 47.75,
+      "automated": 11.0,
+      "visual": 18.75,
+      "code": 9.5,
+      "verification": 5.0,
+      "efficiency": 5.0,
+      "gatePassRate": 0.0,
+      "scoreSpread": 5.5,
+      "costMedianUsd": 1.1091423749999976,
+      "costRangeUsd": [
+        0.8922247499999969,
+        1.3260599999999982
+      ]
+    },
+    {
+      "modelSlug": "xai-grok-4-5",
+      "briefId": "brand",
+      "runs": 2,
+      "rawScore": 51.0,
+      "officialScore": 49.0,
+      "automated": 18.0,
+      "visual": 14.25,
+      "code": 8.75,
+      "verification": 5.0,
+      "efficiency": 5.0,
+      "gatePassRate": 0.0,
+      "scoreSpread": 4.0,
+      "costMedianUsd": 0.3226673999999994,
+      "costRangeUsd": [
+        0.3184376000000011,
+        0.32689719999999767
+      ]
+    },
+    {
+      "modelSlug": "xai-grok-4-5",
+      "briefId": "ops",
+      "runs": 2,
+      "rawScore": 49.25,
+      "officialScore": 47.75,
+      "automated": 14.0,
+      "visual": 17.75,
+      "code": 7.5,
+      "verification": 5.0,
+      "efficiency": 5.0,
+      "gatePassRate": 0.0,
+      "scoreSpread": 5.5,
+      "costMedianUsd": 0.38211499999999954,
+      "costRangeUsd": [
+        0.3820219999999992,
+        0.3822079999999999
+      ]
+    },
+    {
+      "modelSlug": "xai-grok-4-5",
+      "briefId": "launch",
+      "runs": 2,
+      "rawScore": 45.25,
+      "officialScore": 45.25,
+      "automated": 9.0,
+      "visual": 17.0,
+      "code": 9.25,
+      "verification": 5.0,
+      "efficiency": 5.0,
+      "gatePassRate": 0.0,
+      "scoreSpread": 4.5,
+      "costMedianUsd": 0.2910963999999989,
+      "costRangeUsd": [
+        0.28275719999999893,
+        0.2994355999999989
+      ]
+    }
+  ]
+}
