@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="SiteOS Round 1 benchmark results across four web-development models and three briefs.">
+  <title>SiteOS Round 1 benchmark</title>
+  <link rel="stylesheet" href="./siteos-r1.css">
+  <script src="./dashboard.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to results</a>
+  <header class="topbar">
+    <a class="brand" href="/r1/">SiteOS benchmark</a>
+    <nav class="round-nav" aria-label="Benchmark rounds">
+      <a href="/r0/">Round 0</a>
+      <a href="/r1/" aria-current="page">Round 1</a>
+    </nav>
+    <span>Frozen benchmark · July 2026</span>
+  </header>
+
+  <main id="main" class="dashboard-shell">
+    <div id="load-error" class="load-error" role="alert" hidden></div>
+    <section class="outcome-hero" aria-labelledby="outcome-title">
+      <div>
+        <p class="eyebrow">Round 1 · repeated multi-brief evaluation</p>
+        <p class="status-label">Benchmark outcome</p>
+        <h1 id="outcome-title">No qualified winner</h1>
+        <p class="lede">GPT-5.6 SOL led Round 1 on aggregate raw and official score, but no tested model passed all mandatory gates. Round 1 therefore produced no qualified benchmark winner.</p>
+        <div class="outcome-pair" aria-label="Round 1 outcome summary">
+          <span><small>Highest scoring model</small><strong id="highest-model">Loading…</strong></span>
+          <span class="warning"><small>Qualified winner</small><strong>None</strong></span>
+        </div>
+      </div>
+      <dl id="hero-stats" class="hero-stats" aria-label="Round 1 cohort facts"></dl>
+    </section>
+
+    <aside class="gate-warning" aria-labelledby="gate-warning-title">
+      <div><p class="section-kicker">Mandatory-gate status</p><h2 id="gate-warning-title">Reliability prevented qualification</h2></div>
+      <p>A mandatory-gate failure caps a run’s official score at 49. Every model recorded a 0% suite gate-pass rate and 0/3 category coverage, so none qualified. Raw scores remain visible for diagnosis; official scores enforce the reliability rule.</p>
+    </aside>
+
+    <section class="section" aria-labelledby="standings-title">
+      <header class="section-heading"><div><p class="section-kicker">Overall standings</p><h2 id="standings-title">Performance before and after gate enforcement</h2></div><p>Ranking follows the frozen order: gate-pass rate, category coverage, raw score, consistency, cost, then elapsed time.</p></header>
+      <div class="table-scroll"><table id="standings-table"><caption>Round 1 overall model standings</caption></table></div>
+      <p class="table-note"><strong>Raw</strong> totals all score components. <strong>Official</strong> applies the mandatory-gate cap to each run before repetition and suite aggregation.</p>
+    </section>
+
+    <section class="section" aria-labelledby="brief-title">
+      <header class="section-heading"><div><p class="section-kicker">Scores by brief</p><h2 id="brief-title">Brand, operations and launch</h2></div><p>Each cell is the median of two repetitions.</p></header>
+      <div id="brief-tabs" class="tabs" role="tablist" aria-label="Select brief"></div>
+      <div class="table-scroll"><table id="brief-table"><caption id="brief-caption">Scores by brief</caption></table></div>
+    </section>
+
+    <section class="section" aria-labelledby="components-title">
+      <header class="section-heading"><div><p class="section-kicker">Component comparison</p><h2 id="components-title">Where model profiles differ</h2></div><p>Every bar starts at zero and uses the printed component maximum. The table below is the complete text equivalent.</p></header>
+      <div id="component-charts" class="component-charts" aria-label="Component score charts"></div>
+      <div class="table-scroll"><table id="component-table"><caption>Accessible text comparison of all model components</caption></table></div>
+    </section>
+
+    <section class="section" aria-labelledby="runs-title">
+      <header class="section-heading"><div><p class="section-kicker">Run-level detail</p><h2 id="runs-title">All authoritative runs</h2></div><p>Candidate codes and run IDs are available only inside each advanced evidence disclosure.</p></header>
+      <div class="filters">
+        <label>Model <select id="run-model-filter"><option value="all">All models</option></select></label>
+        <label>Brief <select id="run-brief-filter"><option value="all">All briefs</option></select></label>
+      </div>
+      <p id="run-count" class="table-note" aria-live="polite"></p>
+      <div class="table-scroll"><table id="runs-table"><caption>Round 1 run-level scores and gate outcomes</caption></table></div>
+    </section>
+
+    <section class="section split-section" aria-labelledby="review-title">
+      <div><p class="section-kicker">Review and adjudication</p><h2 id="review-title">Blinded, isolated AI review</h2></div>
+      <div class="prose"><p>Round 1 used two isolated blinded AI visual-review passes, two isolated blinded AI code-review passes, and authoritative automated Playwright scoring. Targeted isolated AI adjudication occurred only where the frozen disagreement rules triggered.</p><div id="adjudication-summary" class="adjudication-summary"></div><p>No reviewer was described or treated as human.</p></div>
+    </section>
+
+    <section class="section" aria-labelledby="method-title">
+      <header class="section-heading"><div><p class="section-kicker">Methodology and limitations</p><h2 id="method-title">How to interpret Round 1</h2></div></header>
+      <div class="method-grid">
+        <article><h3>Scoring weights</h3><p>Automated 60, visual 20, code 10, verification 5 and efficiency 5. Mandatory-gate failures cap a run’s official score at 49.</p></article>
+        <article><h3>Review aggregation</h3><p>Two reviews use arithmetic means for common and brief components. A triggered third review uses component medians across three scores.</p></article>
+        <article><h3>Repeated runs</h3><p>Model/brief cells use repetition medians. The suite score equally weights Brand, Ops and Launch.</p></article>
+        <article><h3>Limits</h3><p>Two repetitions per cell are a small sample. Subjective review was AI-based. Costs are captured inference costs, not total operating cost. No tested model qualified.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer>SiteOS Round 1 reports comparative performance without claiming a qualified winner.</footer>
+</body>
+</html>

@@ -1,0 +1,84 @@
+const modelNames={
+  'openai-gpt-5-6-sol':'GPT-5.6 SOL',
+  'xai-grok-4-5':'Grok 4.5',
+  'anthropic-claude-fable-5':'Claude Fable 5',
+  'moonshot-kimi-k2-7-code':'Kimi K2.7 Code'
+};
+const briefNames={brand:'Brand',ops:'Ops',launch:'Launch'};
+const componentLabels={automated:'Automated',visual:'Visual',code:'Code',verification:'Verification',efficiency:'Efficiency',consistencyIndex:'Consistency',medianCostUsd:'Median cost'};
+const fmt=(value,digits=2)=>Number(value).toFixed(digits).replace(/\.00$/,'').replace(/(\.\d)0$/,'$1');
+const money=value=>`$${Number(value).toFixed(3)}`;
+const percent=value=>`${Math.round(Number(value)*100)}%`;
+const minutes=value=>`${fmt(Number(value)/60000,1)} min`;
+const name=slug=>modelNames[slug]||slug;
+const cell=(tag,text,attrs='')=>`<${tag}${attrs}>${text}</${tag}>`;
+
+async function load(){
+  const response=await fetch('./data/round1-results.json',{cache:'no-store'});
+  if(!response.ok)throw new Error(`Result data returned ${response.status}`);
+  const data=await response.json();
+  if(data.round!=='round1'||data.validRuns!==data.runs.length)throw new Error('Canonical Round 1 data failed its public integrity check.');
+  render(data);
+}
+
+function render(data){
+  const models=data.standings.length;
+  const briefs=new Set(data.briefCells.map(row=>row.briefId)).size;
+  const repetitions=Math.min(...data.briefCells.map(row=>row.runs));
+  document.querySelector('#highest-model').textContent=name(data.standings[0].modelSlug);
+  const stats=[['Valid runs',data.validRuns],['Models',models],['Briefs',briefs],['Repetitions / cell',repetitions],['Invalid runs',data.invalidRuns],['Targeted adjudications',data.adjudications.length],['Qualified winners',data.standings.filter(row=>row.suiteGatePassRate>0).length]];
+  document.querySelector('#hero-stats').innerHTML=stats.map(([label,value])=>`<div><dt>${label}</dt><dd>${value}</dd></div>`).join('');
+  renderStandings(data.standings);
+  renderBriefs(data.briefCells,data.standings);
+  renderComponents(data.standings);
+  renderRuns(data.runs,data.standings);
+  const counts=data.adjudications.reduce((result,row)=>({...result,[row.role]:(result[row.role]||0)+1}),{});
+  document.querySelector('#adjudication-summary').innerHTML=Object.entries(counts).map(([role,count])=>`<span><strong>${count}</strong> ${role} adjudication</span>`).join('');
+}
+
+function renderStandings(rows){
+  const head=['Rank','Model','Official /100','Raw /100','Automated /60','Visual /20','Code /10','Verification /5','Efficiency /5','Gate pass','Coverage','Consistency /100','Median cost','Status'];
+  const body=rows.map(row=>`<tr>${cell('td',row.rank)}${cell('td',name(row.modelSlug),' class="model-cell"')}${cell('td',fmt(row.aggregateOfficial))}${cell('td',fmt(row.aggregateRaw))}${cell('td',fmt(row.components.automated))}${cell('td',fmt(row.components.visual))}${cell('td',fmt(row.components.code))}${cell('td',fmt(row.components.verification))}${cell('td',fmt(row.components.efficiency))}${cell('td',percent(row.suiteGatePassRate))}${cell('td',`${row.categoryCoverage}/3`)}${cell('td',fmt(row.consistencyIndex))}${cell('td',money(row.medianCostUsd))}${cell('td','Not qualified',' class="not-qualified"')}</tr>`).join('');
+  document.querySelector('#standings-table').innerHTML=`<caption>Round 1 overall model standings</caption><thead><tr>${head.map(value=>cell('th',value,' scope="col"')).join('')}</tr></thead><tbody>${body}</tbody>`;
+}
+
+function renderBriefs(cells,standings){
+  const tabs=document.querySelector('#brief-tabs');
+  tabs.innerHTML=['brand','ops','launch'].map((brief,index)=>`<button type="button" role="tab" id="tab-${brief}" aria-controls="brief-table" aria-selected="${index===0}" data-brief="${brief}">${briefNames[brief]}</button>`).join('');
+  const rank=new Map(standings.map(row=>[row.modelSlug,row.rank]));
+  const draw=brief=>{
+    tabs.querySelectorAll('button').forEach(button=>button.setAttribute('aria-selected',String(button.dataset.brief===brief)));
+    const rows=cells.filter(row=>row.briefId===brief).sort((a,b)=>rank.get(a.modelSlug)-rank.get(b.modelSlug));
+    const head=['Model','Official','Raw','Automated','Visual','Code','Verification','Efficiency','Spread','Cost range','Gate pass'];
+    const body=rows.map(row=>`<tr>${cell('td',name(row.modelSlug),' class="model-cell"')}${cell('td',fmt(row.officialScore))}${cell('td',fmt(row.rawScore))}${cell('td',fmt(row.automated))}${cell('td',fmt(row.visual))}${cell('td',fmt(row.code))}${cell('td',fmt(row.verification))}${cell('td',fmt(row.efficiency))}${cell('td',fmt(row.scoreSpread))}${cell('td',`${money(row.costRangeUsd[0])}–${money(row.costRangeUsd[1])}`)}${cell('td',percent(row.gatePassRate))}</tr>`).join('');
+    document.querySelector('#brief-table').innerHTML=`<caption id="brief-caption">${briefNames[brief]} scores by model</caption><thead><tr>${head.map(value=>cell('th',value,' scope="col"')).join('')}</tr></thead><tbody>${body}</tbody>`;
+  };
+  tabs.addEventListener('click',event=>{if(event.target.matches('[data-brief]'))draw(event.target.dataset.brief)});
+  tabs.addEventListener('keydown',event=>{const buttons=[...tabs.querySelectorAll('button')];const current=buttons.indexOf(document.activeElement);if(!['ArrowLeft','ArrowRight'].includes(event.key)||current<0)return;event.preventDefault();const next=(current+(event.key==='ArrowRight'?1:-1)+buttons.length)%buttons.length;buttons[next].focus();buttons[next].click()});
+  draw('brand');
+}
+
+function renderComponents(rows){
+  const specs=[['automated',60],['visual',20],['code',10],['verification',5],['efficiency',5],['consistencyIndex',100],['medianCostUsd',Math.max(...rows.map(row=>row.medianCostUsd))]];
+  document.querySelector('#component-charts').innerHTML=specs.map(([key,max])=>`<article class="chart"><h3>${componentLabels[key]}</h3>${rows.map(row=>{const value=key in row.components?row.components[key]:row[key];return `<div class="chart-row"><span>${name(row.modelSlug)}</span><span class="bar-track" aria-hidden="true"><span class="bar" style="width:${max?Math.max(0,Math.min(100,value/max*100)):0}%"></span></span><strong>${key==='medianCostUsd'?money(value):fmt(value)}</strong></div>`}).join('')}<div class="axis" aria-hidden="true"><span>0</span><span>${key==='medianCostUsd'?money(max):max}</span></div></article>`).join('');
+  const head=['Model',...specs.map(([key,max])=>`${componentLabels[key]}${key==='medianCostUsd'?'':` /${max}`}`)];
+  const body=rows.map(row=>`<tr>${cell('td',name(row.modelSlug),' class="model-cell"')}${specs.map(([key])=>{const value=key in row.components?row.components[key]:row[key];return cell('td',key==='medianCostUsd'?money(value):fmt(value))}).join('')}</tr>`).join('');
+  document.querySelector('#component-table').innerHTML=`<caption>Accessible text comparison of all model components</caption><thead><tr>${head.map(value=>cell('th',value,' scope="col"')).join('')}</tr></thead><tbody>${body}</tbody>`;
+}
+
+function renderRuns(runs,standings){
+  const modelFilter=document.querySelector('#run-model-filter');
+  const briefFilter=document.querySelector('#run-brief-filter');
+  standings.forEach(row=>modelFilter.insertAdjacentHTML('beforeend',`<option value="${row.modelSlug}">${name(row.modelSlug)}</option>`));
+  Object.entries(briefNames).forEach(([value,label])=>briefFilter.insertAdjacentHTML('beforeend',`<option value="${value}">${label}</option>`));
+  const draw=()=>{
+    const filtered=runs.filter(row=>(modelFilter.value==='all'||row.modelSlug===modelFilter.value)&&(briefFilter.value==='all'||row.briefId===briefFilter.value));
+    document.querySelector('#run-count').textContent=`Showing ${filtered.length} of ${runs.length} runs`;
+    const head=['Model','Brief','Rep','Official','Raw','Auto','Visual','Code','Verify','Efficiency','Cap','Failed gates','Cost','Elapsed','Advanced evidence'];
+    const body=filtered.map(row=>`<tr>${cell('td',name(row.modelSlug),' class="model-cell"')}${cell('td',briefNames[row.briefId])}${cell('td',row.repetition)}${cell('td',fmt(row.officialScore))}${cell('td',fmt(row.rawScore))}${cell('td',fmt(row.components.automated))}${cell('td',fmt(row.components.visual))}${cell('td',fmt(row.components.code))}${cell('td',fmt(row.components.verification))}${cell('td',fmt(row.components.efficiency))}${cell('td',row.hardGateCapped?'<span class="cap-badge">Applied</span>':'No')}${cell('td',`<ul class="gate-list">${row.failedGates.map(gate=>`<li>${gate}</li>`).join('')}</ul>`)}${cell('td',money(row.costUsd))}${cell('td',minutes(row.elapsedMs))}${cell('td',`<details><summary>IDs and review detail</summary><dl><dt>Candidate</dt><dd>${row.candidateCode}</dd><dt>Run</dt><dd>${row.runId}</dd><dt>Visual reviews</dt><dd>${row.reviewAggregates.visual.reviewCount}</dd><dt>Code reviews</dt><dd>${row.reviewAggregates.code.reviewCount}</dd></dl></details>`)}</tr>`).join('');
+    document.querySelector('#runs-table').innerHTML=`<caption>Round 1 run-level scores and gate outcomes</caption><thead><tr>${head.map(value=>cell('th',value,' scope="col"')).join('')}</tr></thead><tbody>${body}</tbody>`;
+  };
+  modelFilter.addEventListener('change',draw);briefFilter.addEventListener('change',draw);draw();
+}
+
+load().catch(error=>{const box=document.querySelector('#load-error');box.hidden=false;box.textContent=`Round 1 result data could not be loaded: ${error.message}`});
