@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORBIT/01 — Kinetic desktop light</title>
+    <meta name="description" content="ORBIT/01 kinetic desktop light. A fictional product created for the SiteOS benchmark.">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="launch-shell" data-testid="launch-shell" data-mode="focus">
+      <a class="skip-link" href="#main-content">Skip to content</a>
+
+      <header class="site-header" data-testid="site-header">
+        <div class="header-inner">
+          <a class="brand" href="#top" aria-label="ORBIT/01 home">ORBIT/01</a>
+          <nav class="nav-desktop" aria-label="Primary">
+            <a href="#chapter-form">Form</a>
+            <a href="#chapter-light">Light</a>
+            <a href="#chapter-control">Control</a>
+            <a href="#specifications">Specifications</a>
+          </nav>
+          <button type="button" class="btn btn-header" data-testid="register-open" data-register-open>
+            Register interest
+          </button>
+          <button
+            type="button"
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            data-nav-toggle
+          >
+            <span class="nav-toggle-bars" aria-hidden="true"></span>
+            <span class="visually-hidden">Menu</span>
+          </button>
+        </div>
+        <div id="mobile-menu" class="nav-mobile" hidden data-mobile-menu>
+          <nav aria-label="Mobile">
+            <a href="#chapter-form" data-nav-link>Form</a>
+            <a href="#chapter-light" data-nav-link>Light</a>
+            <a href="#chapter-control" data-nav-link>Control</a>
+            <a href="#specifications" data-nav-link>Specifications</a>
+            <button type="button" class="btn btn-block" data-register-open data-nav-link>
+              Register interest
+            </button>
+          </nav>
+        </div>
+      </header>
+
+      <main id="main-content">
+        <section class="hero" id="top" aria-labelledby="hero-heading">
+          <div class="hero-copy">
+            <p class="eyebrow">Kinetic desktop light · Concept 01</p>
+            <h1 id="hero-heading">Light, given an orbit.</h1>
+            <p class="lede">
+              Two illuminated rings move as one quiet instrument—turning focused light,
+              ambient colour and a familiar daily rhythm into a single desk object.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#mode-section">Explore the object</a>
+              <a class="btn btn-ghost" href="#specifications">View specifications</a>
+            </div>
+            <p class="disclosure">A fictional product created for the SiteOS benchmark.</p>
+          </div>
+          <div class="hero-stage-wrap">
+            <div
+              class="product-stage"
+              data-testid="product-stage"
+              data-stage
+              aria-label="ORBIT/01 product stage showing nested illuminated rings"
+            >
+              <img
+                class="stage-poster"
+                data-testid="product-stage-fallback"
+                src="./assets/poster.svg"
+                width="640"
+                height="720"
+                alt="ORBIT/01 nested rings on a circular base, graphite finish"
+                decoding="async"
+                fetchpriority="high"
+              >
+              <canvas class="stage-canvas" data-stage-canvas hidden aria-hidden="true"></canvas>
+              <div class="stage-css" data-stage-css aria-hidden="true">
+                <div class="ring-scene" data-ring-scene>
+                  <div class="ring-base"></div>
+                  <div class="ring-outer" data-ring-outer>
+                    <div class="ring-outer-band"></div>
+                  </div>
+                  <div class="ring-inner" data-ring-inner>
+                    <div class="ring-inner-band"></div>
+                  </div>
+                  <div class="ring-hinge"></div>
+                  <div class="stage-glow" data-stage-glow></div>
+                </div>
+              </div>
+              <p class="stage-mode-cue" data-mode-cue aria-live="polite">
+                <span class="cue-icon" aria-hidden="true" data-cue-icon>◈</span>
+                <span data-cue-label>01 · Focus</span>
+                <span class="cue-sep" aria-hidden="true">·</span>
+                <span data-cue-colour>Clear neutral light</span>
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="modes" id="mode-section" aria-labelledby="modes-heading">
+          <div class="section-head">
+            <h2 id="modes-heading">Three modes. One continuous gesture.</h2>
+          </div>
+          <div
+            class="mode-controls"
+            data-testid="mode-controls"
+            role="group"
+            aria-label="Lighting modes"
+          >
+            <button
+              type="button"
+              class="mode-btn is-active"
+              id="mode-focus"
+              data-testid="mode-focus"
+              data-mode="focus"
+              aria-pressed="true"
+            >
+              <span class="mode-label">01 · Focus</span>
+              <span class="mode-colour">Clear neutral light</span>
+              <span class="mode-copy">
+                The inner ring angles toward the work surface while the outer field lowers,
+                keeping contrast where the task needs it.
+              </span>
+              <span class="mode-noncolour" aria-hidden="true">Task · directed</span>
+            </button>
+            <button
+              type="button"
+              class="mode-btn"
+              id="mode-drift"
+              data-testid="mode-drift"
+              data-mode="drift"
+              aria-pressed="false"
+            >
+              <span class="mode-label">02 · Drift</span>
+              <span class="mode-colour">Warm low-intensity light</span>
+              <span class="mode-copy">
+                Both rings settle into a wider, quieter field designed for reading, sketching
+                and the last hour of the working day.
+              </span>
+              <span class="mode-noncolour" aria-hidden="true">Ambient · soft</span>
+            </button>
+            <button
+              type="button"
+              class="mode-btn"
+              id="mode-signal"
+              data-testid="mode-signal"
+              data-mode="signal"
+              aria-pressed="false"
+            >
+              <span class="mode-label">03 · Signal</span>
+              <span class="mode-colour">Saturated directional colour</span>
+              <span class="mode-copy">
+                A restrained colour layer marks a timer, transition or notification without
+                adding another screen to the desk.
+              </span>
+              <span class="mode-noncolour" aria-hidden="true">Alert · colour band</span>
+            </button>
+          </div>
+          <p class="mode-status" data-mode-status>
+            Current mode: <strong data-mode-status-text>Focus — Clear neutral light</strong>
+          </p>
+        </section>
+
+        <section class="story" aria-label="Product story">
+          <div class="story-layout">
+            <div class="story-stage-sticky" aria-hidden="true">
+              <div class="story-stage-frame" data-story-stage>
+                <div class="mini-scene" data-mini-scene>
+                  <div class="mini-base"></div>
+                  <div class="mini-outer"></div>
+                  <div class="mini-inner"></div>
+                  <div class="mini-glow"></div>
+                </div>
+              </div>
+            </div>
+            <div class="story-chapters">
+              <article
+                class="chapter"
+                id="chapter-form"
+                data-testid="chapter-form"
+                data-chapter="form"
+              >
+                <p class="eyebrow">Form</p>
+                <h2>A moving joint becomes the silhouette.</h2>
+                <p>
+                  The central hinge is not hidden inside a housing. It gives the object its
+                  stance, defines the direction of light and makes every adjustment legible
+                  from across the room.
+                </p>
+              </article>
+              <article
+                class="chapter"
+                id="chapter-light"
+                data-testid="chapter-light"
+                data-chapter="light"
+              >
+                <p class="eyebrow">Light</p>
+                <h2>Task and atmosphere share the same geometry.</h2>
+                <p>
+                  The inner ring produces a directed working field. The outer ring softens the
+                  surrounding surface, reducing the hard edge between the desk and the room.
+                </p>
+              </article>
+              <article
+                class="chapter"
+                id="chapter-control"
+                data-testid="chapter-control"
+                data-chapter="control"
+              >
+                <p class="eyebrow">Control</p>
+                <h2>Turn, tilt, pause.</h2>
+                <p>
+                  One tactile control moves through intensity and mode. The interface should
+                  reveal state immediately, then recede instead of asking for constant
+                  attention.
+                </p>
+              </article>
+              <div class="long-copy">
+                <p>
+                  ORBIT/01 is intentionally described as an object with behaviour rather than a
+                  collection of features. The benchmark implementation should make the
+                  relationship between physical angle, lighting mode and interface state
+                  understandable even when animation is disabled, the enhanced renderer is
+                  unavailable or the visitor is navigating with a keyboard. Atmosphere is
+                  valuable only when the product remains legible.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="materials" aria-labelledby="materials-heading">
+          <div class="section-head bleed">
+            <h2 id="materials-heading" class="overlap-title">
+              <span class="overlap-mask">Quiet surfaces, visible movement.</span>
+            </h2>
+          </div>
+          <ul class="material-list">
+            <li>
+              <img src="./assets/material-shell.svg" alt="" width="120" height="80" decoding="async">
+              <div>
+                <h3>Anodised shell</h3>
+                <p>A fine matte surface keeps reflected highlights controlled around the ring profile.</p>
+              </div>
+            </li>
+            <li>
+              <img src="./assets/material-edge.svg" alt="" width="120" height="80" decoding="async">
+              <div>
+                <h3>Diffused light edge</h3>
+                <p>A continuous translucent band makes mode and intensity visible without exposing individual light points.</p>
+              </div>
+            </li>
+            <li>
+              <img src="./assets/material-base.svg" alt="" width="120" height="80" decoding="async">
+              <div>
+                <h3>Weighted base</h3>
+                <p>A low circular base gives the moving rings a stable visual and physical anchor.</p>
+              </div>
+            </li>
+          </ul>
+
+          <figure class="missing-media" data-testid="missing-media-fallback">
+            <div class="missing-media-fallback" role="img" aria-label="Lifestyle night scene unavailable — editorial fallback panel">
+              <span class="missing-media-label">Night study · fixture unavailable</span>
+              <span class="missing-media-title">The desk holds its own horizon.</span>
+              <span class="missing-media-note">Intentional art direction when lifestyle media is missing.</span>
+            </div>
+            <figcaption class="visually-hidden">
+              Lifestyle night-scene image is unavailable; an art-directed fallback is shown instead.
+            </figcaption>
+          </figure>
+        </section>
+
+        <section
+          class="specifications"
+          id="specifications"
+          data-testid="specifications"
+          aria-labelledby="specs-heading"
+        >
+          <div class="section-head">
+            <h2 id="specs-heading">Specifications</h2>
+            <p class="spec-note">Fictional concept data.</p>
+          </div>
+          <dl class="spec-grid">
+            <div><dt>Height</dt><dd>410 mm</dd></div>
+            <div><dt>Ring diameter</dt><dd>320 mm</dd></div>
+            <div><dt>Base diameter</dt><dd>170 mm</dd></div>
+            <div><dt>Concept mass</dt><dd>2.8 kg</dd></div>
+            <div><dt>Controls</dt><dd>Rotary press control</dd></div>
+            <div><dt>Modes</dt><dd>Focus · Drift · Signal</dd></div>
+            <div><dt>Power</dt><dd>External low-voltage concept supply</dd></div>
+            <div><dt>Finish names</dt><dd>Graphite · Chalk</dd></div>
+          </dl>
+          <div class="finish-swatches" aria-hidden="true">
+            <span class="swatch swatch-graphite"><img src="./assets/finish-graphite.svg" alt="" width="48" height="48"></span>
+            <span class="swatch swatch-chalk"><img src="./assets/finish-chalk.svg" alt="" width="48" height="48"></span>
+          </div>
+        </section>
+
+        <section class="closing" id="register" aria-labelledby="closing-heading">
+          <p class="eyebrow">Concept release</p>
+          <h2 id="closing-heading">Follow ORBIT/01 from study to working prototype.</h2>
+          <p class="lede">
+            Register an email address and preferred finish to receive the deterministic
+            benchmark confirmation.
+          </p>
+          <button type="button" class="btn btn-primary" data-register-open>
+            Register interest
+          </button>
+
+          <div
+            class="register-panel"
+            data-testid="register-form"
+            data-register-panel
+            hidden
+          >
+            <form class="register-form" data-register-form novalidate>
+              <h3 class="form-title">Register interest</h3>
+              <div class="field">
+                <label for="reg-email">Email</label>
+                <input
+                  id="reg-email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  placeholder="you@example.com"
+                >
+                <p class="field-error" data-error-email hidden>Enter a valid email address.</p>
+              </div>
+              <fieldset class="field">
+                <legend>Preferred finish</legend>
+                <label class="radio">
+                  <input type="radio" name="finish" value="graphite" required>
+                  <span>Graphite</span>
+                </label>
+                <label class="radio">
+                  <input type="radio" name="finish" value="chalk">
+                  <span>Chalk</span>
+                </label>
+                <p class="field-error" data-error-finish hidden>Select a preferred finish.</p>
+              </fieldset>
+              <label class="check">
+                <input type="checkbox" name="consent" required>
+                <span>I understand this is a fictional benchmark product and consent to local registration only.</span>
+              </label>
+              <p class="field-error" data-error-consent hidden>Consent is required.</p>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Register interest</button>
+                <button type="button" class="btn btn-ghost" data-register-close>Cancel</button>
+              </div>
+            </form>
+            <p class="register-success" data-testid="register-success" data-register-success hidden>
+              Interest registered locally. ORBIT/01 would use this preference for a future concept update.
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>ORBIT/01 · SiteOS benchmark · Not offered for sale</p>
+      </footer>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

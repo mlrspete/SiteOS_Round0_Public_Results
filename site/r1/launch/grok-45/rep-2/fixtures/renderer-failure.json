@@ -1,0 +1,4 @@
+{
+  "forceFailure": false,
+  "note": "Set forceFailure true or use ?failRenderer=1"
+}

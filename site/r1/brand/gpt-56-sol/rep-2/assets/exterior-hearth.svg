@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Hearth 24 exterior</title>
+  <desc id="desc">A generous dark studio with a glowing window sits beneath tall trees.</desc>
+  <defs>
+    <linearGradient id="sky" y2="1"><stop stop-color="#596a65"/><stop offset="1" stop-color="#c28b63"/></linearGradient>
+    <linearGradient id="glow" x2="1" y2="1"><stop stop-color="#f5c280"/><stop offset="1" stop-color="#b8643f"/></linearGradient>
+    <pattern id="clad" width="19" height="20" patternUnits="userSpaceOnUse"><rect width="14" height="20" fill="#222a28"/><rect x="14" width="5" height="20" fill="#111816"/></pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1160" cy="243" r="124" fill="#f0bc7c" opacity=".35"/>
+  <g fill="#263832" opacity=".86"><path d="M64 0h128l27 652H38Z"/><path d="M1311 0h93l73 691h-239Z"/><path d="M1457 0h63l80 521V0Z"/></g>
+  <g stroke="#304640" stroke-width="28" opacity=".8"><path d="m154 177 256-177M130 303 0 172M1350 203 1128 0M1388 292l212-196"/></g>
+  <path d="M0 625c340-106 576-70 817-99s465 8 783 74v400H0Z" fill="#3f5047"/>
+  <path d="m252 398 1026-32 194 128-1107 59Z" fill="#101614"/>
+  <path d="M365 553 1472 494v350l-1107 37Z" fill="url(#clad)"/>
+  <path d="M252 398 365 553v328L252 743Z" fill="#1e2925"/>
+  <path d="M471 557 1035 527v329l-564 19Z" fill="url(#glow)"/>
+  <path d="M491 576 1015 548v286l-524 18Z" fill="#cd8757" opacity=".4"/>
+  <path d="m755 544 8 320" stroke="#1c2522" stroke-width="16"/>
+  <path d="M1063 526 1361 510v341l-298 10Z" fill="#222b28"/>
+  <path d="M1085 547 1339 534v297l-254 9Z" fill="#495650"/>
+  <path d="M1102 563 1322 552v108l-220 8Z" fill="#91634b" opacity=".52"/>
+  <g fill="#ead2a1" opacity=".8"><path d="M566 788h153l-28-94H591Z"/><path d="m831 811 88-4-14-116-66 3Z"/><circle cx="859" cy="667" r="25"/></g>
+  <path d="M329 882 1494 844l-47 55-1074 42Z" fill="#222f2a"/>
+  <path d="M0 872c303-83 530 56 817 25s507-72 783-16v119H0Z" fill="#4f5d4c"/>
+  <g stroke="#9e9b72" stroke-width="4" opacity=".6"><path d="m53 1000 65-205m45 205-13-238m100 238 46-176m973 176 45-183m51 183-8-216m111 216 51-202"/></g>
+</svg>

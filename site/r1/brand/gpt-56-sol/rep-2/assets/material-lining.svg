@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-labelledby="title">
+  <title id="title">Warm internal lining detail</title>
+  <rect width="600" height="800" fill="#b48457"/>
+  <g fill="none" stroke="#775333" opacity=".5">
+    <path d="M86 0v800M190 0v800M307 0v800M421 0v800M532 0v800" stroke-width="3"/>
+    <path d="M0 178c140-35 285 32 600-15M0 474c185 41 338-47 600 8M0 692c180-44 332 36 600-11"/>
+    <path d="M20 96c67 45 117 38 159 3M334 326c54-48 117-39 198 2M101 612c80 33 147 28 209-5" stroke-width="2"/>
+  </g>
+  <rect x="0" y="0" width="600" height="800" fill="#e3bb7e" opacity=".15"/>
+  <path d="M307 0v800" stroke="#573c29" stroke-width="10" opacity=".35"/>
+</svg>

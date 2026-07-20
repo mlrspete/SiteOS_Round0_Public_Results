@@ -1,0 +1,91 @@
+{
+  "brand": "ORBIT/01",
+  "nav": ["Form", "Light", "Control", "Specifications"],
+  "hero": {
+    "eyebrow": "Kinetic desktop light · Concept 01",
+    "heading": "Light, given an orbit.",
+    "body": "Two illuminated rings move as one quiet instrument—turning focused light, ambient colour and a familiar daily rhythm into a single desk object.",
+    "primaryCta": "Explore the object",
+    "secondaryCta": "View specifications",
+    "disclosure": "A fictional product created for the SiteOS benchmark."
+  },
+  "modes": {
+    "heading": "Three modes. One continuous gesture.",
+    "items": [
+      {
+        "id": "focus",
+        "label": "01 · Focus",
+        "colour": "Clear neutral light",
+        "copy": "The inner ring angles toward the work surface while the outer field lowers, keeping contrast where the task needs it."
+      },
+      {
+        "id": "drift",
+        "label": "02 · Drift",
+        "colour": "Warm low-intensity light",
+        "copy": "Both rings settle into a wider, quieter field designed for reading, sketching and the last hour of the working day."
+      },
+      {
+        "id": "signal",
+        "label": "03 · Signal",
+        "colour": "Saturated directional colour",
+        "copy": "A restrained colour layer marks a timer, transition or notification without adding another screen to the desk."
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "form",
+      "eyebrow": "Form",
+      "heading": "A moving joint becomes the silhouette.",
+      "body": "The central hinge is not hidden inside a housing. It gives the object its stance, defines the direction of light and makes every adjustment legible from across the room."
+    },
+    {
+      "id": "light",
+      "eyebrow": "Light",
+      "heading": "Task and atmosphere share the same geometry.",
+      "body": "The inner ring produces a directed working field. The outer ring softens the surrounding surface, reducing the hard edge between the desk and the room."
+    },
+    {
+      "id": "control",
+      "eyebrow": "Control",
+      "heading": "Turn, tilt, pause.",
+      "body": "One tactile control moves through intensity and mode. The interface should reveal state immediately, then recede instead of asking for constant attention."
+    }
+  ],
+  "longCopy": "ORBIT/01 is intentionally described as an object with behaviour rather than a collection of features. The benchmark implementation should make the relationship between physical angle, lighting mode and interface state understandable even when animation is disabled, the enhanced renderer is unavailable or the visitor is navigating with a keyboard. Atmosphere is valuable only when the product remains legible.",
+  "materials": {
+    "heading": "Quiet surfaces, visible movement.",
+    "items": [
+      {
+        "name": "Anodised shell",
+        "copy": "A fine matte surface keeps reflected highlights controlled around the ring profile."
+      },
+      {
+        "name": "Diffused light edge",
+        "copy": "A continuous translucent band makes mode and intensity visible without exposing individual light points."
+      },
+      {
+        "name": "Weighted base",
+        "copy": "A low circular base gives the moving rings a stable visual and physical anchor."
+      }
+    ]
+  },
+  "specifications": {
+    "Height": "410 mm",
+    "Ring diameter": "320 mm",
+    "Base diameter": "170 mm",
+    "Concept mass": "2.8 kg",
+    "Controls": "Rotary press control",
+    "Modes": "Focus · Drift · Signal",
+    "Power": "External low-voltage concept supply",
+    "Finish names": "Graphite · Chalk"
+  },
+  "closing": {
+    "eyebrow": "Concept release",
+    "heading": "Follow ORBIT/01 from study to working prototype.",
+    "body": "Register an email address and preferred finish to receive the deterministic benchmark confirmation.",
+    "cta": "Register interest"
+  },
+  "successMessage": "Interest registered locally. ORBIT/01 would use this preference for a future concept update.",
+  "finishes": ["Graphite", "Chalk"]
+}

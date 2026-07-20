@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ORBIT/01 — a kinetic desktop light built around two nested illuminated rings. A fictional product created for the SiteOS benchmark.">
+    <title>ORBIT/01 — Light, given an orbit.</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body data-mode="focus">
+    <div class="shell" data-testid="launch-shell">
+      <a class="skip-link" href="#main">Skip to content</a>
+
+      <header class="site-header" id="top">
+        <div class="header-inner">
+          <a class="brand" href="#top" aria-label="ORBIT/01 home">
+            <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <ellipse cx="12" cy="12" rx="9" ry="3.4" fill="none" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+            ORBIT/01
+          </a>
+          <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+            <span class="menu-toggle-label" data-menu-label>Menu</span>
+            <span class="menu-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+          </button>
+          <nav class="site-nav" id="site-nav" aria-label="Sections">
+            <ul>
+              <li><a href="#form">Form</a></li>
+              <li><a href="#light">Light</a></li>
+              <li><a href="#control">Control</a></li>
+              <li><a href="#specifications">Specifications</a></li>
+            </ul>
+            <a class="button button-primary header-cta" href="#register" data-testid="register-open" data-register-open>Register interest</a>
+          </nav>
+        </div>
+      </header>
+
+      <main id="main">
+        <!-- ============ HERO ============ -->
+        <section class="hero" aria-labelledby="hero-heading">
+          <div class="hero-stage" aria-hidden="true">
+            <svg class="hero-rings" viewBox="0 0 640 760" focusable="false">
+              <defs>
+                <radialGradient id="hero-pool" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.32"/>
+                  <stop offset="100%" stop-color="var(--accent)" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="hero-outer" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="var(--ring-outer)" stop-opacity="0.95"/>
+                  <stop offset="100%" stop-color="var(--ring-outer)" stop-opacity="0.35"/>
+                </linearGradient>
+                <linearGradient id="hero-inner" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="var(--accent)"/>
+                  <stop offset="100%" stop-color="var(--ring-outer)" stop-opacity="0.6"/>
+                </linearGradient>
+              </defs>
+              <ellipse cx="320" cy="700" rx="290" ry="46" fill="url(#hero-pool)"/>
+              <ellipse cx="320" cy="668" rx="118" ry="20" fill="#11161f" stroke="#2a3442" stroke-width="2"/>
+              <rect x="312" y="380" width="16" height="286" rx="8" fill="#161d29" stroke="#2a3442" stroke-width="1.5"/>
+              <g class="hero-outer-ring">
+                <ellipse cx="320" cy="330" rx="226" ry="196" fill="none" stroke="url(#hero-outer)" stroke-width="17"/>
+              </g>
+              <g class="hero-inner-ring">
+                <ellipse cx="320" cy="330" rx="138" ry="66" fill="none" stroke="url(#hero-inner)" stroke-width="15" transform="rotate(-14 320 330)"/>
+              </g>
+              <circle cx="320" cy="330" r="11" fill="#1a2230" stroke="var(--accent)" stroke-width="2.5"/>
+            </svg>
+          </div>
+          <div class="hero-copy">
+            <p class="eyebrow">Kinetic desktop light · Concept 01</p>
+            <h1 id="hero-heading" class="hero-heading"><span class="hero-line">Light,</span> <span class="hero-line">given an</span> <span class="hero-line hero-line-accent">orbit.</span></h1>
+            <p class="hero-body">Two illuminated rings move as one quiet instrument—turning focused light, ambient colour and a familiar daily rhythm into a single desk object.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#modes">Explore the object</a>
+              <a class="button button-ghost" href="#specifications">View specifications</a>
+            </div>
+            <p class="disclosure">A fictional product created for the SiteOS benchmark.</p>
+          </div>
+        </section>
+
+        <!-- ============ STAGE + MODES + SCROLL STORY ============ -->
+        <div class="orbit-scroll">
+          <div class="stage-sticky">
+            <figure class="product-stage" data-testid="product-stage" data-stage aria-label="Spatial view of the ORBIT/01 nested-ring light">
+              <canvas class="stage-canvas" data-stage-canvas aria-hidden="true" hidden></canvas>
+              <div class="stage-fallback" data-testid="product-stage-fallback" data-stage-fallback role="img" aria-label="Static poster of ORBIT/01: two nested illuminated rings above a weighted circular base">
+                <svg class="fallback-rings" viewBox="0 0 640 760" aria-hidden="true" focusable="false">
+                  <defs>
+                    <radialGradient id="fb-pool" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.3"/>
+                      <stop offset="100%" stop-color="var(--accent)" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="fb-outer" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="var(--ring-outer)" stop-opacity="0.9"/>
+                      <stop offset="100%" stop-color="var(--ring-outer)" stop-opacity="0.3"/>
+                    </linearGradient>
+                    <linearGradient id="fb-inner" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="var(--accent)"/>
+                      <stop offset="100%" stop-color="var(--ring-outer)" stop-opacity="0.55"/>
+                    </linearGradient>
+                  </defs>
+                  <ellipse class="fb-pool" cx="320" cy="700" rx="280" ry="44" fill="url(#fb-pool)"/>
+                  <ellipse cx="320" cy="668" rx="118" ry="20" fill="#11161f" stroke="#2a3442" stroke-width="2"/>
+                  <rect x="312" y="380" width="16" height="286" rx="8" fill="#161d29" stroke="#2a3442" stroke-width="1.5"/>
+                  <g class="fb-outer-ring">
+                    <ellipse cx="320" cy="330" rx="226" ry="196" fill="none" stroke="url(#fb-outer)" stroke-width="17"/>
+                  </g>
+                  <g class="fb-inner-ring">
+                    <ellipse cx="320" cy="330" rx="138" ry="66" fill="none" stroke="url(#fb-inner)" stroke-width="15"/>
+                  </g>
+                  <circle cx="320" cy="330" r="11" fill="#1a2230" stroke="var(--accent)" stroke-width="2.5"/>
+                </svg>
+              </div>
+              <figcaption class="stage-readout">
+                <span class="stage-readout-mode" data-stage-mode aria-live="polite">01 · Focus — inner ring angled 55° toward the desk, outer field lowered.</span>
+                <span class="stage-readout-tag" data-stage-render>static poster</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="panels">
+            <!-- Mode selector -->
+            <section class="panel modes-panel" id="modes" aria-labelledby="modes-heading">
+              <h2 class="section-heading" id="modes-heading">Three modes. One continuous gesture.</h2>
+              <div class="mode-controls" data-testid="mode-controls" role="group" aria-label="Lighting modes">
+                <button class="mode-card" type="button" data-testid="mode-focus" data-mode-button="focus" aria-pressed="true">
+                  <span class="mode-label">01 · Focus</span>
+                  <span class="mode-colour">Clear neutral light</span>
+                  <span class="mode-copy">The inner ring angles toward the work surface while the outer field lowers, keeping contrast where the task needs it.</span>
+                  <span class="mode-state"><span class="mode-state-dot" aria-hidden="true"></span><span class="mode-state-text">Active</span></span>
+                </button>
+                <button class="mode-card" type="button" data-testid="mode-drift" data-mode-button="drift" aria-pressed="false">
+                  <span class="mode-label">02 · Drift</span>
+                  <span class="mode-colour">Warm low-intensity light</span>
+                  <span class="mode-copy">Both rings settle into a wider, quieter field designed for reading, sketching and the last hour of the working day.</span>
+                  <span class="mode-state"><span class="mode-state-dot" aria-hidden="true"></span><span class="mode-state-text">Active</span></span>
+                </button>
+                <button class="mode-card" type="button" data-testid="mode-signal" data-mode-button="signal" aria-pressed="false">
+                  <span class="mode-label">03 · Signal</span>
+                  <span class="mode-colour">Saturated directional colour</span>
+                  <span class="mode-copy">A restrained colour layer marks a timer, transition or notification without adding another screen to the desk.</span>
+                  <span class="mode-state"><span class="mode-state-dot" aria-hidden="true"></span><span class="mode-state-text">Active</span></span>
+                </button>
+              </div>
+            </section>
+
+            <!-- Chapter 1 -->
+            <section class="panel chapter" id="form" data-testid="chapter-form" data-chapter="form" aria-labelledby="chapter-form-heading">
+              <p class="eyebrow">Form</p>
+              <h2 class="chapter-heading" id="chapter-form-heading">A moving joint becomes the silhouette.</h2>
+              <p class="chapter-body">The central hinge is not hidden inside a housing. It gives the object its stance, defines the direction of light and makes every adjustment legible from across the room.</p>
+            </section>
+
+            <!-- Chapter 2 -->
+            <section class="panel chapter" id="light" data-testid="chapter-light" data-chapter="light" aria-labelledby="chapter-light-heading">
+              <p class="eyebrow">Light</p>
+              <h2 class="chapter-heading" id="chapter-light-heading">Task and atmosphere share the same geometry.</h2>
+              <p class="chapter-body">The inner ring produces a directed working field. The outer ring softens the surrounding surface, reducing the hard edge between the desk and the room.</p>
+            </section>
+
+            <!-- Chapter 3 -->
+            <section class="panel chapter" id="control" data-testid="chapter-control" data-chapter="control" aria-labelledby="chapter-control-heading">
+              <p class="eyebrow">Control</p>
+              <h2 class="chapter-heading" id="chapter-control-heading">Turn, tilt, pause.</h2>
+              <p class="chapter-body">One tactile control moves through intensity and mode. The interface should reveal state immediately, then recede instead of asking for constant attention.</p>
+            </section>
+          </div>
+        </div>
+
+        <!-- Long-copy fixture -->
+        <section class="long-copy" aria-label="Design intent">
+          <blockquote>
+            <p>ORBIT/01 is intentionally described as an object with behaviour rather than a collection of features. The benchmark implementation should make the relationship between physical angle, lighting mode and interface state understandable even when animation is disabled, the enhanced renderer is unavailable or the visitor is navigating with a keyboard. Atmosphere is valuable only when the product remains legible.</p>
+          </blockquote>
+        </section>
+
+        <!-- ============ MATERIALS ============ -->
+        <section class="materials" id="materials" aria-labelledby="materials-heading">
+          <h2 class="section-heading" id="materials-heading">Quiet surfaces, visible movement.</h2>
+          <div class="materials-grid">
+            <article class="material-card">
+              <div class="material-swatch swatch-shell" aria-hidden="true"></div>
+              <h3>Anodised shell</h3>
+              <p>A fine matte surface keeps reflected highlights controlled around the ring profile.</p>
+            </article>
+            <article class="material-card">
+              <div class="material-swatch swatch-edge" aria-hidden="true"></div>
+              <h3>Diffused light edge</h3>
+              <p>A continuous translucent band makes mode and intensity visible without exposing individual light points.</p>
+            </article>
+            <article class="material-card">
+              <div class="material-swatch swatch-base" aria-hidden="true"></div>
+              <h3>Weighted base</h3>
+              <p>A low circular base gives the moving rings a stable visual and physical anchor.</p>
+            </article>
+          </div>
+
+          <figure class="lifestyle" data-lifestyle>
+            <img class="lifestyle-img" src="./assets/orbit-01-nightscene.jpg" alt="ORBIT/01 in Drift mode on a desk at night" loading="lazy" width="1280" height="720" data-lifestyle-img>
+            <div class="lifestyle-fallback" data-testid="missing-media-fallback" data-lifestyle-fallback hidden>
+              <svg viewBox="0 0 640 360" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <radialGradient id="lf-glow" cx="30%" cy="55%" r="55%">
+                    <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.35"/>
+                    <stop offset="100%" stop-color="var(--accent)" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="640" height="360" fill="#0b0f16"/>
+                <rect width="640" height="360" fill="url(#lf-glow)"/>
+                <line x1="0" y1="300" x2="640" y2="300" stroke="#222c3a" stroke-width="2"/>
+                <ellipse cx="196" cy="186" rx="96" ry="84" fill="none" stroke="var(--ring-outer)" stroke-opacity="0.7" stroke-width="7"/>
+                <ellipse cx="196" cy="186" rx="58" ry="26" fill="none" stroke="var(--accent)" stroke-width="6" transform="rotate(-12 196 186)"/>
+                <rect x="192" y="208" width="8" height="86" rx="4" fill="#1a2230"/>
+                <ellipse cx="196" cy="298" rx="52" ry="9" fill="#141b26"/>
+              </svg>
+              <p class="lifestyle-fallback-note">Night scene unavailable in this concept build — the ring silhouette stands in for the room.</p>
+            </div>
+            <figcaption class="lifestyle-caption">The last hour of the working day, held by a wider, quieter field.</figcaption>
+          </figure>
+        </section>
+
+        <!-- ============ SPECIFICATIONS ============ -->
+        <section class="specifications" id="specifications" data-testid="specifications" aria-labelledby="specs-heading">
+          <h2 class="section-heading" id="specs-heading">Specifications</h2>
+          <p class="specs-note">Fictional concept data — nothing here describes a shipping product.</p>
+          <dl class="specs-list">
+            <div class="spec-row"><dt>Height</dt><dd>410 mm</dd></div>
+            <div class="spec-row"><dt>Ring diameter</dt><dd>320 mm</dd></div>
+            <div class="spec-row"><dt>Base diameter</dt><dd>170 mm</dd></div>
+            <div class="spec-row"><dt>Concept mass</dt><dd>2.8 kg</dd></div>
+            <div class="spec-row"><dt>Controls</dt><dd>Rotary press control</dd></div>
+            <div class="spec-row"><dt>Modes</dt><dd>Focus · Drift · Signal</dd></div>
+            <div class="spec-row"><dt>Power</dt><dd>External low-voltage concept supply</dd></div>
+            <div class="spec-row"><dt>Finish names</dt><dd>Graphite · Chalk</dd></div>
+          </dl>
+        </section>
+
+        <!-- ============ CLOSING CTA / REGISTRATION ============ -->
+        <section class="register" id="register" aria-labelledby="register-heading">
+          <p class="eyebrow">Concept release</p>
+          <h2 class="register-heading" id="register-heading">Follow ORBIT/01 from study to working prototype.</h2>
+          <p class="register-body">Register an email address and preferred finish to receive the deterministic benchmark confirmation.</p>
+
+          <form class="register-form" data-testid="register-form" data-register-form novalidate>
+            <div class="field">
+              <label for="reg-email">Email address</label>
+              <input id="reg-email" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="you@example.test" aria-describedby="reg-email-error">
+              <p class="field-error" id="reg-email-error" data-error-for="email" hidden>Enter a valid email address.</p>
+            </div>
+            <fieldset class="field field-finish" aria-describedby="reg-finish-error">
+              <legend>Preferred finish</legend>
+              <div class="finish-options">
+                <label class="finish-option">
+                  <input type="radio" name="finish" value="Graphite" required>
+                  <span class="finish-chip finish-graphite" aria-hidden="true"></span>
+                  <span>Graphite</span>
+                </label>
+                <label class="finish-option">
+                  <input type="radio" name="finish" value="Chalk" required>
+                  <span class="finish-chip finish-chalk" aria-hidden="true"></span>
+                  <span>Chalk</span>
+                </label>
+              </div>
+              <p class="field-error" id="reg-finish-error" data-error-for="finish" hidden>Choose a preferred finish.</p>
+            </fieldset>
+            <div class="field field-consent">
+              <label class="consent-label">
+                <input id="reg-consent" name="consent" type="checkbox" required aria-describedby="reg-consent-error">
+                <span>I understand this is a fictional benchmark product and my details stay on this device.</span>
+              </label>
+              <p class="field-error" id="reg-consent-error" data-error-for="consent" hidden>Consent is required to register interest.</p>
+            </div>
+            <button class="button button-primary register-submit" type="submit">Register interest</button>
+            <p class="register-success" data-testid="register-success" data-register-success role="status" hidden>Interest registered locally. ORBIT/01 would use this preference for a future concept update.</p>
+          </form>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>ORBIT/01 · A fictional product created for the SiteOS benchmark. No orders, no network, no tracking.</p>
+      </footer>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

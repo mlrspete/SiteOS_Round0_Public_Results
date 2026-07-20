@@ -1,0 +1,21 @@
+{
+  "product": "ORBIT/01",
+  "eyebrow": "Kinetic desktop light · Concept 01",
+  "heading": "Light, given an orbit.",
+  "modes": ["focus", "drift", "signal"],
+  "finishes": ["Graphite", "Chalk"],
+  "specifications": {
+    "height": "410 mm",
+    "ringDiameter": "320 mm",
+    "baseDiameter": "170 mm",
+    "conceptMass": "2.8 kg",
+    "controls": "Rotary press control",
+    "modes": "Focus · Drift · Signal",
+    "power": "External low-voltage concept supply",
+    "finishNames": "Graphite · Chalk"
+  },
+  "longCopy": "ORBIT/01 is intentionally described as an object with behaviour rather than a collection of features. The benchmark implementation should make the relationship between physical angle, lighting mode and interface state understandable even when animation is disabled, the enhanced renderer is unavailable or the visitor is navigating with a keyboard. Atmosphere is valuable only when the product remains legible.",
+  "successMessage": "Interest registered locally. ORBIT/01 would use this preference for a future concept update.",
+  "missingMedia": "./assets/lifestyle-night.jpg",
+  "forcedRendererFailure": false
+}

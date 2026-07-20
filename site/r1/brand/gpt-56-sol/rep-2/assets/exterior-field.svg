@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Field 18 exterior</title>
+  <desc id="desc">A broad timber-lined studio opens onto a planted garden court.</desc>
+  <defs>
+    <linearGradient id="sky" y2="1"><stop stop-color="#d6d5c7"/><stop offset="1" stop-color="#aeb7a8"/></linearGradient>
+    <linearGradient id="room" x2="0" y2="1"><stop stop-color="#d8b786"/><stop offset="1" stop-color="#8a6848"/></linearGradient>
+    <pattern id="dark" width="17" height="20" patternUnits="userSpaceOnUse"><rect width="12" height="20" fill="#343c38"/><rect x="12" width="5" height="20" fill="#202724"/></pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <path d="M0 380 286 255l199 125 255-181 287 179 240-145 333 183v584H0Z" fill="#7c897d" opacity=".5"/>
+  <path d="M0 596c261-93 454-56 704-80s503-22 896 76v408H0Z" fill="#657566"/>
+  <path d="m231 403 1050-51 174 107-1107 74Z" fill="#202623"/>
+  <path d="M348 533 1455 459v357l-1107 50Z" fill="url(#dark)"/>
+  <path d="M231 403 348 533v333L231 755Z" fill="#232b28"/>
+  <path d="M452 545 1167 498v322l-715 32Z" fill="url(#room)"/>
+  <path d="M469 565 1150 520v282l-681 31Z" fill="#b88a5e"/>
+  <path d="M474 570 1145 526v130l-671 31Z" fill="#807e68" opacity=".72"/>
+  <path d="m684 548 11 293M917 531l7 299" stroke="#272e2b" stroke-width="15"/>
+  <path d="M1188 496 1375 484v332l-187 8Z" fill="#222a27"/>
+  <path d="M1205 512 1357 502v296l-152 7Z" fill="#687269"/>
+  <g fill="#ddd2b2">
+    <path d="m590 758 34-101h139l38 95Z"/><rect x="635" y="745" width="13" height="83"/><rect x="752" y="739" width="13" height="83"/>
+    <path d="M835 779h122v-71H849Z" opacity=".75"/>
+  </g>
+  <path d="m321 868 1142-52 31 32-1138 62Z" fill="#3e4841"/>
+  <path d="M0 826c309-45 536 108 827 48s491-74 773-19v145H0Z" fill="#899276"/>
+  <g fill="#465d4c"><circle cx="120" cy="807" r="95"/><circle cx="1460" cy="789" r="126"/><circle cx="1315" cy="863" r="82"/></g>
+  <g fill="none" stroke="#b4b989" stroke-width="5"><path d="M62 1000q45-214 102-287M157 1000q13-187 87-285M1420 1000q-29-199-96-313M1519 1000q-10-216-99-336"/></g>
+</svg>

@@ -1,0 +1,4 @@
+{
+  "forceFailure": true,
+  "reason": "Forced enhanced-renderer failure fixture for progressive fallback testing."
+}
