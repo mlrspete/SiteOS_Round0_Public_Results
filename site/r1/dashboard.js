@@ -68,13 +68,13 @@ function renderModelCards(rows,cells,runs){
       return `<span><strong>${briefNames[brief]}</strong>${matches.map(run=>`<a href="${buildPath(run)}">Rep ${run.repetition}</a>`).join('')}</span>`;
     }).join('');
     return `<article class="result-card">
-      <div class="card-top"><span>${providers[row.modelSlug]}</span><span class="status-pill">Qualification provisional</span></div>
+      <div class="card-top"><span>${providers[row.modelSlug]}</span><span class="status-pill">Not qualified</span></div>
       <h3>${name(row.modelSlug)}</h3>
       <div class="raw-score"><span>Aggregate raw score · ${index+1} of ${ordered.length}</span><div><strong>${fmt(row.aggregateRaw)}</strong><span>/100</span></div></div>
       <p class="official-score">Recorded official aggregate <strong>${fmt(row.aggregateOfficial)}/100</strong></p>
       <div class="metrics"><span>Automated <b>${fmt(row.components.automated)}/60</b></span><span>Visual <b>${fmt(row.components.visual)}/20</b></span><span>Code <b>${fmt(row.components.code)}/10</b></span><span>Verify + efficiency <b>${fmt(row.components.verification+row.components.efficiency)}/10</b></span></div>
       <div class="brief-scores">${modelCells.map(item=>`<span>${briefNames[item.briefId]} raw <b>${fmt(item.rawScore)}</b></span>`).join('')}</div>
-      <div class="provisional-note"><strong>Recorded gate pass: 0%.</strong> This does not currently establish a model-quality failure; the evaluator contract is being corrected.</div>
+      <div class="qualification-note"><strong>Recorded gate pass: 0%.</strong> The corrected brief-faithful reanalysis still leaves this model not qualified.</div>
       <div class="card-actions"><details class="build-menu"><summary class="button primary">View all six builds</summary><div class="build-link-groups">${buildGroups}</div></details></div>
     </article>`;
   }).join('');
@@ -89,7 +89,7 @@ function renderBriefs(cells,standings,runs){
     const head=['Model','Raw /100','Recorded official','Automated /60','Visual /20','Code /10','Verify /5','Efficiency /5','Spread','Cost range','Qualification','Builds'];
     const body=rows.map(row=>{
       const live=runs.filter(run=>run.modelSlug===row.modelSlug&&run.briefId===brief).sort((a,b)=>a.repetition-b.repetition).map(run=>`<a class="build-link compact" href="${buildPath(run)}">Rep ${run.repetition}</a>`).join('');
-      return `<tr>${cell('td',name(row.modelSlug),' class="model-cell"')}${cell('td',fmt(row.rawScore))}${cell('td',fmt(row.officialScore))}${cell('td',fmt(row.automated))}${cell('td',fmt(row.visual))}${cell('td',fmt(row.code))}${cell('td',fmt(row.verification))}${cell('td',fmt(row.efficiency))}${cell('td',fmt(row.scoreSpread))}${cell('td',`${money(row.costRangeUsd[0])}–${money(row.costRangeUsd[1])}`)}${cell('td','Provisional',' class="provisional-cell"')}${cell('td',live)}</tr>`;
+      return `<tr>${cell('td',name(row.modelSlug),' class="model-cell"')}${cell('td',fmt(row.rawScore))}${cell('td',fmt(row.officialScore))}${cell('td',fmt(row.automated))}${cell('td',fmt(row.visual))}${cell('td',fmt(row.code))}${cell('td',fmt(row.verification))}${cell('td',fmt(row.efficiency))}${cell('td',fmt(row.scoreSpread))}${cell('td',`${money(row.costRangeUsd[0])}–${money(row.costRangeUsd[1])}`)}${cell('td','Not qualified',' class="qualification-cell"')}${cell('td',live)}</tr>`;
     }).join('');
     document.querySelector('#brief-table').innerHTML=`<caption id="brief-caption">${briefNames[brief]} scores by model</caption><thead><tr>${head.map(value=>cell('th',value,' scope="col"')).join('')}</tr></thead><tbody>${body}</tbody>`;
   };
