@@ -1,5 +1,7 @@
 # SiteOS Round 1 methodology
 
+> The procedure below describes the frozen original result. A post-round audit found evaluator requirements not declared in the briefs, so qualification and capped scores are provisional. See [R1_GATE_AUDIT.md](./R1_GATE_AUDIT.md).
+
 Round 1 combines existing authoritative automated Playwright scoring with two isolated blinded AI visual-review passes and two isolated blinded AI code-review passes. Review sessions received only immutable candidate-coded packets and were denied identities, provider/model information, run IDs, automated scores, costs, standings, and other reviewer outputs. The frozen native stage string was retained for compatibility; separate provenance records truthfully identify the reviewers as AI.
 
 Targeted isolated AI adjudication was performed only where frozen disagreement rules triggered: visual total difference greater than 4 or brief-component difference greater than 3, and code total difference greater than 3. Adjudicators saw targeted blinded evidence but no prior scores or reasoning. Two-review components use arithmetic means; three-review components use medians.
