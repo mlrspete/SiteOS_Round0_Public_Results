@@ -27,7 +27,7 @@
         <p class="eyebrow">Round 1 · repeated multi-brief evaluation</p>
         <p class="status-label">Benchmark outcome</p>
         <h1 id="outcome-title">No qualified winner</h1>
-        <p class="lede">GPT-5.6 SOL led Round 1 on aggregate raw and official score, but no tested model passed all mandatory gates. Round 1 therefore produced no qualified benchmark winner.</p>
+        <p class="lede">GPT-5.6 SOL led Round 1 on aggregate raw and official score, but the corrected brief-faithful gate reanalysis still left 0 of 24 outputs qualified. Round 1 therefore produced no qualified benchmark winner.</p>
         <div class="outcome-pair" aria-label="Round 1 outcome summary">
           <span><small>Highest scoring model</small><strong id="highest-model">Loading…</strong></span>
           <span class="warning"><small>Qualified winner</small><strong>None</strong></span>
@@ -38,8 +38,9 @@
 
     <aside class="gate-warning" aria-labelledby="gate-warning-title">
       <div><p class="section-kicker">Mandatory-gate status</p><h2 id="gate-warning-title">Reliability prevented qualification</h2></div>
-      <p>A mandatory-gate failure caps a run’s official score at 49. Every model recorded a 0% suite gate-pass rate and 0/3 category coverage, so none qualified. Raw scores remain visible for diagnosis; official scores enforce the reliability rule.</p>
+      <p>Invalid evaluator assumptions were removed in the corrected reanalysis, but every output still failed at least one brief-faithful mandatory gate. A mandatory-gate failure caps a run’s official score at 49. Every model recorded a 0% suite gate-pass rate and 0/3 category coverage, so none qualified. Raw scores remain visible for diagnosis; official scores enforce the reliability rule.</p>
     </aside>
+    <p class="table-note"><strong>Public reanalysis note:</strong> <a href="/r1/ROUND1_REANALYSIS.md">Corrected Round 1 gate summary</a>. The original gate audit remains preserved as historical evidence.</p>
 
     <section class="section" aria-labelledby="standings-title">
       <header class="section-heading"><div><p class="section-kicker">Overall standings</p><h2 id="standings-title">Performance before and after gate enforcement</h2></div><p>Ranking follows the frozen order: gate-pass rate, category coverage, raw score, consistency, cost, then elapsed time.</p></header>

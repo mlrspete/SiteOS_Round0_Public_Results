@@ -1,6 +1,13 @@
 # SiteOS Round 1 results
 
-All 24 authoritative baseline runs were valid. No run passed all mandatory gates, so official scores are capped at 49 where applicable.
+The corrected brief-faithful reanalysis removed invalid evaluator assumptions, but the final outcome is unchanged: 0 of 24 outputs qualified and no outcome is undetermined. Original raw scores, descriptive scores, reviews, costs, builds, screenshots, capped recorded scores and historical gate records remain unchanged.
+
+## Final qualification
+
+- GPT-5.6 SOL: Not qualified — performance score 48.58/100.
+- Grok 4.5: Not qualified — performance score 47.33/100.
+- Claude Fable 5: Not qualified — performance score 46.08/100.
+- Kimi K2.7 Code: Not qualified — performance score 41.67/100.
 
 ## Overall standings
 
@@ -35,7 +42,8 @@ Two and only two frozen-rule triggers occurred: `C-E025B423` visual (first-two t
 ## Failures and limitations
 
 - All 24 authoritative records were valid completed runs; there were no invalid units in the final cohort. Preserved infrastructure/recovery attempts are not additional scored runs.
-- Every scored run failed at least one mandatory gate; none is a qualified benchmark winner.
+- Every scored run failed at least one mandatory gate; none is qualified under corrected brief-faithful gates.
 - Review is AI-based, not human review. Subjective visual/code judgments remain a limitation despite independent passes and targeted adjudication.
 - The cohort has two repetitions per model/brief cell, so consistency estimates are descriptive and small-sample.
 - Costs are inference costs already captured in authoritative run records; hosting, review labor, and credit-purchase fees are excluded.
+- The original gate audit remains preserved as historical evidence alongside the corrected reanalysis.
