@@ -1,8 +1,15 @@
 # SiteOS Round 1 results
 
-> **Qualification is provisional.** A post-round contract audit found that several mandatory-gate checks required undeclared implementation details. Raw/component scores remain descriptive evidence; the original gate records and capped official scores are retained for provenance. See [R1_GATE_AUDIT.md](./R1_GATE_AUDIT.md).
+The corrected Round 1 gate reanalysis removed invalid evaluator assumptions, but the final outcome is unchanged: 0 of 24 outputs qualified and no outcome is undetermined. Original raw scores, descriptive scores, reviews, costs, builds, screenshots, capped recorded scores and historical gate records remain unchanged. See [ROUND1_REANALYSIS.md](./ROUND1_REANALYSIS.md) and [R1_GATE_AUDIT.md](./R1_GATE_AUDIT.md).
 
-All 24 authoritative baseline runs were valid. The original evaluator recorded no fully gate-passing run and capped official scores at 49 where applicable. That qualification conclusion is under corrected reanalysis.
+Final qualification by model:
+
+- GPT-5.6 SOL: Not qualified — performance score 53.42/100.
+- Grok 4.5: Not qualified — performance score 48.50/100.
+- Claude Fable 5: Not qualified — performance score 47.50/100.
+- Kimi K2.7 Code: Not qualified — performance score 42.75/100.
+
+All 24 authoritative baseline runs were valid. The original evaluator recorded no fully gate-passing run and capped official scores at 49 where applicable. That qualification conclusion is final under corrected brief-faithful gates.
 
 ## Frozen recorded standings
 
@@ -37,7 +44,8 @@ Two and only two frozen-rule triggers occurred: `C-E025B423` visual (first-two t
 ## Failures and limitations
 
 - All 24 authoritative records were valid completed runs; there were no invalid units in the final cohort. Preserved infrastructure/recovery attempts are not additional scored runs.
-- Every scored run failed at least one mandatory gate under the original evaluator. Qualification is provisional pending implementation-independent reanalysis.
+- Every scored run failed at least one mandatory gate under corrected brief-faithful gates. No output qualified.
 - Review is AI-based, not human review. Subjective visual/code judgments remain a limitation despite independent passes and targeted adjudication.
 - The cohort has two repetitions per model/brief cell, so consistency estimates are descriptive and small-sample.
 - Costs are inference costs already captured in authoritative run records; hosting, review labor, and credit-purchase fees are excluded.
+- The original gate audit is preserved as historical evidence.

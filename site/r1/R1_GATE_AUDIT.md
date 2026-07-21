@@ -1,10 +1,10 @@
 # Round 1 gate audit
 
-Status: qualification provisional
+Status: historical evidence
 
 Audit date: 21 July 2026
 
-The published 0% qualification rate is not a reliable model-quality verdict. The evaluator required several implementation details that the briefs did not declare.
+This page records the original gate audit that preceded the corrected public reanalysis. The original evaluator required several implementation details that the briefs did not declare.
 
 ## What failed
 
@@ -24,7 +24,7 @@ They are priorities for corrected re-testing, not automatic passes.
 
 - Raw and component scores remain useful descriptive evidence.
 - Original gate records and capped official scores are retained for provenance.
-- Qualification, capped scores and gate-dependent ranking are provisional.
-- A corrected reanalysis will be published as a new version; the original will not be overwritten.
+- Qualification, capped scores and gate-dependent ranking were part of the original audit record.
+- The corrected reanalysis is published separately in `ROUND1_REANALYSIS.md`; this page remains historical evidence.
 
 The corrected evaluator must accept equivalent semantic controls, interactive descendants and every rendering technique allowed by the brief. It must pass alternative positive controls before candidate outputs are re-tested.
