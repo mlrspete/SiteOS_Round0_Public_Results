@@ -1,8 +1,10 @@
 # SiteOS Round 1 results
 
-All 24 authoritative baseline runs were valid. No run passed all mandatory gates, so official scores are capped at 49 where applicable.
+> **Qualification is provisional.** A post-round contract audit found that several mandatory-gate checks required undeclared implementation details. Raw/component scores remain descriptive evidence; the original gate records and capped official scores are retained for provenance. See [R1_GATE_AUDIT.md](./R1_GATE_AUDIT.md).
 
-## Overall standings
+All 24 authoritative baseline runs were valid. The original evaluator recorded no fully gate-passing run and capped official scores at 49 where applicable. That qualification conclusion is under corrected reanalysis.
+
+## Frozen recorded standings
 
 | Rank | Model | Official | Raw | Automated | Visual | Code | Gate rate | Coverage | Consistency | Median cost |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -35,7 +37,7 @@ Two and only two frozen-rule triggers occurred: `C-E025B423` visual (first-two t
 ## Failures and limitations
 
 - All 24 authoritative records were valid completed runs; there were no invalid units in the final cohort. Preserved infrastructure/recovery attempts are not additional scored runs.
-- Every scored run failed at least one mandatory gate; none is a qualified benchmark winner.
+- Every scored run failed at least one mandatory gate under the original evaluator. Qualification is provisional pending implementation-independent reanalysis.
 - Review is AI-based, not human review. Subjective visual/code judgments remain a limitation despite independent passes and targeted adjudication.
 - The cohort has two repetitions per model/brief cell, so consistency estimates are descriptive and small-sample.
 - Costs are inference costs already captured in authoritative run records; hosting, review labor, and credit-purchase fees are excluded.
