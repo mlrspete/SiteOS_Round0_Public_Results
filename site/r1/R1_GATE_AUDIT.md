@@ -27,4 +27,4 @@ They are priorities for corrected re-testing, not automatic passes.
 - Qualification, capped scores and gate-dependent ranking were part of the original audit record.
 - The corrected reanalysis is published separately in `ROUND1_REANALYSIS.md`; this page remains historical evidence.
 
-The corrected evaluator must accept equivalent semantic controls, interactive descendants and every rendering technique allowed by the brief. It must pass alternative positive controls before candidate outputs are re-tested.
+The corrected evaluator accepts equivalent semantic controls, interactive descendants and the rendering techniques permitted by the briefs. Alternative positive controls passed before candidate outputs were re-tested.
