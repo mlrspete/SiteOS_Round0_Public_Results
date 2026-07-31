@@ -38,7 +38,7 @@ function fmtScore(value) {
 }
 
 function rowHtml(platform) {
-  const badgeClass = `rank-badge ${platform.qualified ? `rank-${Math.min(platform.rank, 3)}` : 'rank-none'}`;
+  const badgeClass = `rank-badge ${platform.qualified && platform.rank <= 3 ? `rank-${platform.rank}` : platform.qualified ? '' : 'rank-none'}`.trim();
   const badgeContent = platform.qualified ? `#${platform.rank}` : '—';
   const statusTag = platform.qualified ? '' : '<span class="status-tag">Not qualified</span>';
   const categories = CATEGORY_LABELS.map(([key, label]) => {
