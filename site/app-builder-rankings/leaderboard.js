@@ -1,12 +1,12 @@
 const CATEGORY_LABELS = [
-  ['functional', 'Functional /20'],
-  ['requirements', 'Requirements /15'],
-  ['dataState', 'Data & state /15'],
-  ['ux', 'UX /15'],
-  ['visual', 'Visual /15'],
-  ['responsive', 'Responsive /10'],
+  ['functional', 'Functional correctness /20'],
+  ['requirements', 'Requirement completion /15'],
+  ['dataState', 'Data and state integrity /15'],
+  ['ux', 'UX and interaction quality /15'],
+  ['visual', 'Visual design quality /15'],
+  ['responsive', 'Responsive quality /10'],
   ['accessibility', 'Accessibility /5'],
-  ['robustness', 'Robustness /5']
+  ['robustness', 'Robustness and performance /5']
 ];
 
 const GATE_LABELS = [
@@ -17,9 +17,13 @@ const GATE_LABELS = [
 ];
 
 function reasonFor(platform) {
-  if (platform.accessStatus === 'Unreviewable') return 'Unreviewable — published URL required a login and no app content was reachable.';
-  const failed = GATE_LABELS.filter(([key]) => platform.gates[key] !== 'Yes').map(([, label]) => label);
-  return `Failed: ${failed.join(', ')}.`;
+  if (platform.accessStatus === 'Unreviewable') return `Unreviewable — ${platform.mainLimitation}`;
+  const failed = GATE_LABELS.filter(([key]) => platform.gates[key] === 'No').map(([, label]) => label);
+  const untested = GATE_LABELS.filter(([key]) => platform.gates[key] === 'Not Tested').map(([, label]) => label);
+  return [
+    failed.length ? `Failed: ${failed.join(', ')}.` : '',
+    untested.length ? `Not tested: ${untested.join(', ')}.` : ''
+  ].filter(Boolean).join(' ');
 }
 
 function orderPlatforms(platforms) {
@@ -53,13 +57,14 @@ function rowHtml(platform) {
         <span class="platform-name">${platform.name}</span>
         ${statusTag}
         <span class="raw-score">${fmtScore(platform.rawScore)}</span>
+        <span class="caret" aria-hidden="true">›</span>
       </button>
       <div class="row-detail" hidden>
         ${reason}
         <div class="categories">${categories}</div>
         <p class="evidence"><strong>Strongest evidence:</strong> ${platform.strongestEvidence}</p>
         <p class="evidence"><strong>Main limitation:</strong> ${platform.mainLimitation}</p>
-        <a class="live-link" href="${platform.publishedUrl}" target="_blank" rel="noopener">View published app</a>
+        <a class="live-link" href="${platform.publishedUrl}" target="_blank" rel="noopener noreferrer">View published app</a>
       </div>
     </li>`;
 }
@@ -83,7 +88,7 @@ async function load() {
   const response = await fetch('./data/results.json', { cache: 'no-store' });
   if (!response.ok) throw new Error(`Result data returned ${response.status}`);
   const data = await response.json();
-  if (!Array.isArray(data.platforms) || data.platforms.length !== 13) throw new Error('App-builder rankings data failed its integrity check.');
+  if (!Array.isArray(data.platforms) || data.platforms.length === 0) throw new Error('App-builder rankings data failed its integrity check.');
   render(data.platforms);
 }
 

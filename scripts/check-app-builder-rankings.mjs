@@ -13,6 +13,7 @@ if (dataText === null) {
   const platforms = data.platforms
   const CATEGORY_KEYS = ['functional', 'requirements', 'dataState', 'ux', 'visual', 'responsive', 'accessibility', 'robustness']
   const GATE_KEYS = ['appLoads', 'primaryWorkflow', 'dataPersists', 'criticalControls']
+  const CATEGORY_MAX = { functional: 20, requirements: 15, dataState: 15, ux: 15, visual: 15, responsive: 10, accessibility: 5, robustness: 5 }
 
   if (!Array.isArray(platforms) || platforms.length !== 13) errors.push(`Expected 13 platforms, found ${Array.isArray(platforms) ? platforms.length : 'not an array'}`)
 
@@ -23,12 +24,15 @@ if (dataText === null) {
     }
     if (!['Reviewed', 'Unreviewable'].includes(p.accessStatus)) errors.push(`${label}: invalid accessStatus ${p.accessStatus}`)
 
+    if (typeof p.publishedUrl === 'string' && !/^https:\/\//.test(p.publishedUrl)) errors.push(`${label}: publishedUrl must be an https URL`)
+
     if (p.accessStatus === 'Unreviewable') {
       if (p.scores !== null) errors.push(`${label}: Unreviewable platform must have scores: null`)
       if (p.rawScore !== null) errors.push(`${label}: Unreviewable platform must have rawScore: null`)
     } else {
       for (const key of CATEGORY_KEYS) {
         if (typeof p.scores?.[key] !== 'number') errors.push(`${label}: scores.${key} must be a number`)
+        else if (p.scores[key] < 0 || p.scores[key] > CATEGORY_MAX[key]) errors.push(`${label}: scores.${key} (${p.scores[key]}) out of range 0-${CATEGORY_MAX[key]}`)
       }
       if (typeof p.rawScore !== 'number') errors.push(`${label}: rawScore must be a number`)
       const sum = CATEGORY_KEYS.reduce((total, key) => total + (p.scores?.[key] ?? 0), 0)
@@ -51,10 +55,10 @@ if (dataText === null) {
   const unreviewableCount = (platforms ?? []).filter(p => p.accessStatus === 'Unreviewable').length
   if (unreviewableCount !== 1) errors.push(`Expected 1 Unreviewable platform, found ${unreviewableCount}`)
 
-  const bySore = [...(platforms ?? [])].filter(p => p.qualified).sort((a, b) => b.rawScore - a.rawScore)
+  const byScore = [...(platforms ?? [])].filter(p => p.qualified).sort((a, b) => b.rawScore - a.rawScore)
   let expectedRank = 1
-  bySore.forEach((p, index) => {
-    if (index > 0 && p.rawScore !== bySore[index - 1].rawScore) expectedRank = index + 1
+  byScore.forEach((p, index) => {
+    if (index > 0 && p.rawScore !== byScore[index - 1].rawScore) expectedRank = index + 1
     if (p.rank !== expectedRank) errors.push(`${p.name}: expected rank ${expectedRank} for rawScore ${p.rawScore}, found ${p.rank}`)
   })
 
