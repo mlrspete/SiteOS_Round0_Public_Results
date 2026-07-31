@@ -1,0 +1,160 @@
+{
+  "platforms": [
+    {
+      "name": "Base44",
+      "publishedUrl": "https://culture-check-core.base44.app/",
+      "accessStatus": "Reviewed",
+      "scores": {"functional": 19, "requirements": 15, "dataState": 14, "ux": 14, "visual": 14, "responsive": 8, "accessibility": 3.5, "robustness": 4},
+      "rawScore": 91.5,
+      "gates": {"appLoads": "Yes", "primaryWorkflow": "Yes", "dataPersists": "Yes", "criticalControls": "Yes"},
+      "qualified": true,
+      "rank": 2,
+      "strongestEvidence": "Created, edited and reloaded a Test Run, added a Pass Test Check, searched and filtered it, and completed the Tester-to-Reviewer workflow.",
+      "mainLimitation": "The 390px dashboard had 20px of horizontal overflow."
+    },
+    {
+      "name": "Figma Make",
+      "publishedUrl": "https://stomp-slash-06889618.figma.site/",
+      "accessStatus": "Reviewed",
+      "scores": {"functional": 18.5, "requirements": 14.5, "dataState": 13.5, "ux": 13.5, "visual": 14.5, "responsive": 8, "accessibility": 3, "robustness": 3.5},
+      "rawScore": 89,
+      "gates": {"appLoads": "Yes", "primaryWorkflow": "Yes", "dataPersists": "Yes", "criticalControls": "Yes"},
+      "qualified": true,
+      "rank": 5,
+      "strongestEvidence": "Created a run, submitted it, switched to Reviewer, marked it Complete, and confirmed the record and recalculated dashboard totals after refresh.",
+      "mainLimitation": "The mobile view had horizontal overflow and related-check creation was not exercised."
+    },
+    {
+      "name": "Flatlogic",
+      "publishedUrl": "https://starter-culture-flatlogic-com-test-app-3240.dev.flatlogic.app/",
+      "accessStatus": "Reviewed",
+      "scores": {"functional": 18.5, "requirements": 14.5, "dataState": 13.5, "ux": 13, "visual": 13.5, "responsive": 9.5, "accessibility": 3.5, "robustness": 4},
+      "rawScore": 90,
+      "gates": {"appLoads": "Yes", "primaryWorkflow": "Yes", "dataPersists": "Yes", "criticalControls": "Yes"},
+      "qualified": true,
+      "rank": 4,
+      "strongestEvidence": "Completed a newly created run through Draft, In Review and Complete; the refreshed dashboard showed 9 total, 5 completed, average 68 and pass rate 80%.",
+      "mainLimitation": "The large small-chart panel leaves substantial unused space."
+    },
+    {
+      "name": "Floot",
+      "publishedUrl": "https://sc-test.floot.app/",
+      "accessStatus": "Reviewed",
+      "scores": {"functional": 9, "requirements": 12, "dataState": 3, "ux": 9.5, "visual": 11, "responsive": 9, "accessibility": 3, "robustness": 3},
+      "rawScore": 59.5,
+      "gates": {"appLoads": "Yes", "primaryWorkflow": "No", "dataPersists": "No", "criticalControls": "No"},
+      "qualified": false,
+      "rank": null,
+      "strongestEvidence": "The dashboard and seeded list loaded, and the date picker and keyboard-operable quality-score slider accepted input.",
+      "mainLimitation": "Saving a valid temporary run showed only a success toast and blank detail/list output; the record was absent after refresh."
+    },
+    {
+      "name": "Google AI Studio",
+      "publishedUrl": "https://starterculture.ai.studio/",
+      "accessStatus": "Reviewed",
+      "scores": {"functional": 18.5, "requirements": 15, "dataState": 14, "ux": 14, "visual": 14, "responsive": 9.5, "accessibility": 3.5, "robustness": 4},
+      "rawScore": 92.5,
+      "gates": {"appLoads": "Yes", "primaryWorkflow": "Yes", "dataPersists": "Yes", "criticalControls": "Yes"},
+      "qualified": true,
+      "rank": 1,
+      "strongestEvidence": "Created a run with two related checks, completed the Tester-to-Reviewer workflow, and verified the Completed record and updated totals after refresh.",
+      "mainLimitation": "Negative-duration and duplicate-submission handling were not exercised."
+    },
+    {
+      "name": "Leap.new",
+      "publishedUrl": "https://staging-leap-new-test-dashboard-tww2.frontend.encr.app/",
+      "accessStatus": "Reviewed",
+      "scores": {"functional": 17.5, "requirements": 14, "dataState": 13, "ux": 13, "visual": 13.5, "responsive": 7, "accessibility": 3, "robustness": 4},
+      "rawScore": 85,
+      "gates": {"appLoads": "Yes", "primaryWorkflow": "Yes", "dataPersists": "Yes", "criticalControls": "Yes"},
+      "qualified": true,
+      "rank": 7,
+      "strongestEvidence": "Created a run, submitted it, completed it as Reviewer, refreshed it successfully, then demonstrated the Draft deletion confirmation on separate temporary records.",
+      "mainLimitation": "Tablet and mobile layouts had horizontal overflow; the status filter menu opened but its option application was not confirmed."
+    },
+    {
+      "name": "Lovable",
+      "publishedUrl": "https://test-run-tracker.lovable.app/",
+      "accessStatus": "Reviewed",
+      "scores": {"functional": 18, "requirements": 14.5, "dataState": 13.5, "ux": 14, "visual": 13.5, "responsive": 10, "accessibility": 4, "robustness": 4},
+      "rawScore": 91.5,
+      "gates": {"appLoads": "Yes", "primaryWorkflow": "Yes", "dataPersists": "Yes", "criticalControls": "Yes"},
+      "qualified": true,
+      "rank": 2,
+      "strongestEvidence": "Saved a Draft, refreshed it, submitted it, switched roles through the select control, and marked it Complete.",
+      "mainLimitation": "Persistence is explicitly browser-local, and related-check creation was not exercised."
+    },
+    {
+      "name": "Macaly",
+      "publishedUrl": "https://fa4awxvphjywo76f9bneqkd7.macaly.app/",
+      "accessStatus": "Reviewed",
+      "scores": {"functional": 12, "requirements": 14, "dataState": 5, "ux": 12.5, "visual": 12.5, "responsive": 9, "accessibility": 3, "robustness": 3.5},
+      "rawScore": 71.5,
+      "gates": {"appLoads": "Yes", "primaryWorkflow": "No", "dataPersists": "No", "criticalControls": "No"},
+      "qualified": false,
+      "rank": null,
+      "strongestEvidence": "The seeded dashboard, detailed list, Draft form, role controls and status/check UI all loaded with realistic sample data.",
+      "mainLimitation": "A newly saved Draft was no longer present after refresh, so data persistence failed."
+    },
+    {
+      "name": "monday Vibe",
+      "publishedUrl": "https://hitrbizs-team.monday.com/vibe/app/10050026",
+      "accessStatus": "Unreviewable",
+      "scores": null,
+      "rawScore": null,
+      "gates": {"appLoads": "No", "primaryWorkflow": "Not Tested", "dataPersists": "Not Tested", "criticalControls": "Not Tested"},
+      "qualified": false,
+      "rank": null,
+      "strongestEvidence": "No published app capability could be assessed.",
+      "mainLimitation": "The supplied URL redirected to the monday.com email/password login screen."
+    },
+    {
+      "name": "Replit Agent",
+      "publishedUrl": "https://attached-assets--panagiotisv1.replit.app/",
+      "accessStatus": "Reviewed",
+      "scores": {"functional": 11.5, "requirements": 12, "dataState": 10, "ux": 10.5, "visual": 11.5, "responsive": 9, "accessibility": 3, "robustness": 4},
+      "rawScore": 71.5,
+      "gates": {"appLoads": "Yes", "primaryWorkflow": "No", "dataPersists": "Yes", "criticalControls": "No"},
+      "qualified": false,
+      "rank": null,
+      "strongestEvidence": "Created and refreshed a Draft successfully, then submitted it to In Review with success feedback.",
+      "mainLimitation": "Only the Tester role was available, so no Reviewer completion journey could be performed."
+    },
+    {
+      "name": "Rocket.new",
+      "publishedUrl": "https://starterculture-ukgju90.public.builtwithrocket.new/",
+      "accessStatus": "Reviewed",
+      "scores": {"functional": 12.5, "requirements": 13.5, "dataState": 10, "ux": 11, "visual": 12.5, "responsive": 9, "accessibility": 3, "robustness": 4},
+      "rawScore": 75.5,
+      "gates": {"appLoads": "Yes", "primaryWorkflow": "No", "dataPersists": "Yes", "criticalControls": "No"},
+      "qualified": false,
+      "rank": null,
+      "strongestEvidence": "Created and refreshed a Draft, then submitted it to In Review with the saved detail retained.",
+      "mainLimitation": "After switching to Reviewer, the In Review detail retained Tester read-only messaging and exposed no completion action."
+    },
+    {
+      "name": "v0",
+      "publishedUrl": "https://nova-psi-lac.vercel.app/",
+      "accessStatus": "Reviewed",
+      "scores": {"functional": 18, "requirements": 14.5, "dataState": 13.5, "ux": 13.5, "visual": 13.5, "responsive": 7, "accessibility": 3.5, "robustness": 4},
+      "rawScore": 87.5,
+      "gates": {"appLoads": "Yes", "primaryWorkflow": "Yes", "dataPersists": "Yes", "criticalControls": "Yes"},
+      "qualified": true,
+      "rank": 6,
+      "strongestEvidence": "Created, refreshed, submitted and completed a run through the Tester and Reviewer roles; the resulting Complete record remained after refresh.",
+      "mainLimitation": "Tablet and mobile views had horizontal overflow."
+    },
+    {
+      "name": "Zite",
+      "publishedUrl": "https://n1v7uns7kq.zite.so/",
+      "accessStatus": "Reviewed",
+      "scores": {"functional": 14, "requirements": 13.5, "dataState": 10.5, "ux": 12.5, "visual": 12.5, "responsive": 8.5, "accessibility": 3, "robustness": 4},
+      "rawScore": 78.5,
+      "gates": {"appLoads": "Yes", "primaryWorkflow": "Not Tested", "dataPersists": "Yes", "criticalControls": "Not Tested"},
+      "qualified": false,
+      "rank": null,
+      "strongestEvidence": "Created a valid Draft and confirmed its full detail record, including values and check area, after refresh.",
+      "mainLimitation": "The status workflow and filter/sort actions were not completed during the live test."
+    }
+  ]
+}
