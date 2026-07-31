@@ -30,6 +30,7 @@ if (dataText === null) {
       for (const key of CATEGORY_KEYS) {
         if (typeof p.scores?.[key] !== 'number') errors.push(`${label}: scores.${key} must be a number`)
       }
+      if (typeof p.rawScore !== 'number') errors.push(`${label}: rawScore must be a number`)
       const sum = CATEGORY_KEYS.reduce((total, key) => total + (p.scores?.[key] ?? 0), 0)
       if (Math.abs(sum - p.rawScore) > 0.001) errors.push(`${label}: rawScore ${p.rawScore} does not match category sum ${sum}`)
     }
